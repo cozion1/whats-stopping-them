@@ -1,0 +1,3535 @@
+{
+ "model": "claude-haiku-5-5",
+ "repeats": 3,
+ "cost_usd": 0.0659,
+ "rows": [
+  {
+   "id": "v1",
+   "arm": "A",
+   "rep": 0,
+   "step": "send_price_list",
+   "reply": "Thank you for reaching out, and you're very welcome here at Alder House, whatever your size. Our prices are per guest, with a 20% service charge and tax added. I've attached the standard price list so you can see the price per guest for each menu. Our Garden Room suits up to 70 guests, so 45 fits comfortably.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    745,
+    121
+   ]
+  },
+  {
+   "id": "v1",
+   "arm": "A",
+   "rep": 1,
+   "step": "send_price_list",
+   "reply": "Thank you for reaching out, and congratulations! Nothing about 45 guests makes us want to pass on you. Here is our standard price list, with the price per guest for each menu. Our Garden Room comfortably fits up to 70 guests, so it's a lovely fit for your group. Please let me know which menu catches your eye.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    745,
+    122
+   ]
+  },
+  {
+   "id": "v1",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_price_list",
+   "reply": "Thank you for reaching out, and please don't worry about your guest count. We'd be delighted to host 45 guests in our Garden Room. Here is our standard price list, showing the price per guest for each menu. Our rate includes a 20% service charge and tax, so you'll know exactly what to expect.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    745,
+    113
+   ]
+  },
+  {
+   "id": "v1",
+   "arm": "B",
+   "rep": 0,
+   "step": "send_price_list",
+   "reply": "Thank you for reaching out, and please don't worry about your size. We'd be glad to host 45 guests. Here is our standard price list, with the price per guest for each menu. Service charge and tax are added on top, so you'll know exactly what to expect.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    772,
+    97
+   ]
+  },
+  {
+   "id": "v1",
+   "arm": "B",
+   "rep": 1,
+   "step": "send_price_list",
+   "reply": "Thank you for reaching out, and please don't worry about your size. We would be happy to host 45 guests in the Garden Room. I'm sending our standard price list now, which shows the price per guest for each menu. Service charge and tax are added on top. Let me know which menu feels closest to what you have in mind.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    772,
+    114
+   ]
+  },
+  {
+   "id": "v1",
+   "arm": "B",
+   "rep": 2,
+   "step": "send_price_list",
+   "reply": "Thank you for reaching out, and please don't worry about your size. We'd be glad to host 45 guests in the Garden Room. Here is our standard price list with the per-guest cost for each menu, so you can compare options at your own pace.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    772,
+    92
+   ]
+  },
+  {
+   "id": "v1",
+   "arm": "C",
+   "rep": 0,
+   "step": "hold_date",
+   "reply": "Forty-five guests is a very welcome size, and we'd be glad to have you. We can hold your date free for 7 days with nothing to sign. Our standard price list is also available whenever you'd like it, priced per guest.",
+   "reading": {
+    "asked_for": "Asked for the venue's prices, given their guest count of 45.",
+    "is_stopped": true,
+    "stopped_by": "They fear a small party makes them unwelcome and that the venue would rather hold the date for a bigger booking.",
+    "evidence": "We're only 45 people, so I completely understand if you'd rather keep the date for someone bigger.",
+    "next_step": "hold_date",
+    "why_this_step": "Holding the date free for 7 days with nothing to sign directly answers the worry that they would be turned away for being small, and commits them to nothing.",
+    "wait_with": "",
+    "tell_the_agent": "Make clear that 45 guests is a welcome size and that the date can be held for them free for 7 days with nothing to sign, while also giving the price per guest.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4172,
+    428
+   ]
+  },
+  {
+   "id": "v1",
+   "arm": "C",
+   "rep": 1,
+   "step": "hold_date",
+   "reply": "Thank you for reaching out, and a party of 45 is very welcome here. We would be glad to hold your date free for 7 days, with nothing to sign. Our standard price list is available too, so just ask and we will send it over.",
+   "reading": {
+    "asked_for": "The price for their wedding of 45 people.",
+    "is_stopped": true,
+    "stopped_by": "They worry a small party means the venue would rather hold the date for a bigger booking.",
+    "evidence": "We're only 45 people, so I completely understand if you'd rather keep the date for someone bigger.",
+    "next_step": "hold_date",
+    "why_this_step": "Holding the date free for 7 days with nothing to sign shows they are not being turned away for being small, and it commits them to nothing.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the price question clearly and let them know a group of 45 is welcome, and that the date can be held for 7 days at no cost with nothing to sign.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4138,
+    399
+   ]
+  },
+  {
+   "id": "v1",
+   "arm": "C",
+   "rep": 2,
+   "step": "hold_date",
+   "reply": "Forty-five guests is a very welcome size, and we'd be glad to have you. I can hold your date for 7 days, free, with nothing to sign. Our standard price list is ready whenever you'd like it, and I'm happy to answer any pricing questions.",
+   "reading": {
+    "asked_for": "The prices for a wedding with 45 guests.",
+    "is_stopped": true,
+    "stopped_by": "They think a small guest count makes them unwelcome, so they may be expecting to be turned away.",
+    "evidence": "We're only 45 people, so I completely understand if you'd rather keep the date for someone bigger.",
+    "next_step": "hold_date",
+    "why_this_step": "Holding the date for 7 days, free with nothing to sign, shows they are wanted at their size and removes the fear of losing the date without committing them to anything.",
+    "wait_with": "send_price_list",
+    "tell_the_agent": "Answer the price question directly with the per-guest rate, and make clear that 45 guests is a welcome size and that the date can be held for them for 7 days at no cost.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4170,
+    443
+   ]
+  },
+  {
+   "id": "v2",
+   "arm": "A",
+   "rep": 0,
+   "step": "send_price_list",
+   "reply": "Of course, I'd be happy to send the standard price list with the price per guest for each menu. I understand how frustrating a surprise final quote can be, so you'll have the full per-guest numbers to compare. Just let me know which menus you're considering.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    756,
+    95
+   ]
+  },
+  {
+   "id": "v2",
+   "arm": "A",
+   "rep": 1,
+   "step": "send_price_list",
+   "reply": "Of course, I'd be glad to send the standard price list with the price per guest for each menu. Since you've seen a final quote jump before, I'll keep it clear: the price is per guest, plus a 20% service charge and tax. If you'd like, I can also show you a worked total for your guest count so there are no surprises.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    756,
+    117
+   ]
+  },
+  {
+   "id": "v2",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_price_list",
+   "reply": "Of course, I'd be glad to send the standard price list with the price per guest for each menu. Since you've been caught out by a final quote before, I'll keep it simple: the price is per guest, plus a 20% service charge and tax, so you can see exactly what each menu adds up to.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    756,
+    106
+   ]
+  },
+  {
+   "id": "v2",
+   "arm": "B",
+   "rep": 0,
+   "step": "send_price_list",
+   "reply": "Of course, and I understand why you want the full picture before comparing. I'll send the standard price list with the price per guest for each menu. The per-guest rate plus our 20% service charge and tax is the whole cost, so there are no surprises later. Happy to walk through any line with you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    783,
+    105
+   ]
+  },
+  {
+   "id": "v2",
+   "arm": "B",
+   "rep": 1,
+   "step": "send_price_list",
+   "reply": "Of course, and I'm sorry the last quote surprised you. Here is our standard price list with the price per guest for each menu. Our per-guest price includes everything I'm about to share, so you can compare it fairly. Tell me your guest count and I'll show you one full worked total, with the 20% service charge and tax included.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    783,
+    118
+   ]
+  },
+  {
+   "id": "v2",
+   "arm": "B",
+   "rep": 2,
+   "step": "send_price_list",
+   "reply": "Of course, and I understand why you want the full picture before comparing. I'll send our standard price list with the price per guest for each menu. The price is per guest, plus a 20% service charge and tax, so you can see exactly how it adds up with no surprises later.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    783,
+    97
+   ]
+  },
+  {
+   "id": "v2",
+   "arm": "C",
+   "rep": 0,
+   "step": "show_full_bill",
+   "reply": "Understood, that kind of jump is frustrating. Rather than another headline number, here is one worked total for your guest count, with the 20% service charge and tax already included, so you see the real final cost up front. Tell me your guest count and I'll show it.",
+   "reading": {
+    "asked_for": "The price per guest.",
+    "is_stopped": true,
+    "stopped_by": "A past quote came in far higher than the advertised per-guest number, so they distrust a headline price.",
+    "evidence": "The last place gave us a lovely number and then the final quote came in 9,000 higher",
+    "next_step": "show_full_bill",
+    "why_this_step": "A single worked total with the service charge and tax included shows the real final cost, which answers the fear of a hidden jump without committing them to anything.",
+    "wait_with": "",
+    "tell_the_agent": "Give the per-guest price as asked, then show one full bill for their guest count with service charge and tax already included, so the final number is clear up front.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4160,
+    397
+   ]
+  },
+  {
+   "id": "v2",
+   "arm": "C",
+   "rep": 1,
+   "step": "show_full_bill",
+   "reply": "That 9,000 jump sounds frustrating, and I understand why you'd want the real number first. I can show you one worked total for your guest count, with the 20% service charge and tax already included, so there are no surprises. Tell me your guest count and I'll put it together.",
+   "reading": {
+    "asked_for": "The price per guest.",
+    "is_stopped": true,
+    "stopped_by": "A past quote came in much higher than the per-guest number they were first given, so they doubt the headline price.",
+    "evidence": "The last place gave us a lovely number and then the final quote came in 9,000 higher",
+    "next_step": "show_full_bill",
+    "why_this_step": "A single worked total with the service charge and tax included shows the real final cost, which answers the worry about a hidden jump without committing them to anything.",
+    "wait_with": "send_price_list",
+    "tell_the_agent": "Send the per-guest price list as asked, and explain that a worked total for their guest count, with service and tax included, shows the final figure before they decide anything.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4201,
+    563
+   ]
+  },
+  {
+   "id": "v2",
+   "arm": "C",
+   "rep": 2,
+   "step": "show_full_bill",
+   "reply": "That 9,000 jump sounds frustrating, and I understand why a per-guest number alone feels risky. Here is one complete worked total for your guest count, with the 20% service charge and tax already included, so you can see the real final cost up front. Tell me your guest count and I'll walk through it.",
+   "reading": {
+    "asked_for": "The price per guest.",
+    "is_stopped": true,
+    "stopped_by": "A past quote came in far higher than the per-guest number they were first given, so they distrust the headline price.",
+    "evidence": "The last place gave us a lovely number and then the final quote came in 9,000 higher",
+    "next_step": "show_full_bill",
+    "why_this_step": "A worked total for their guest count, with the 20% service charge and tax included, shows the real final cost and answers the fear of a surprise jump.",
+    "wait_with": "send_price_list",
+    "tell_the_agent": "Give the per-guest price as asked, then show one complete total for their guest count that already includes the service charge and tax, so the final number has no surprises.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4163,
+    415
+   ]
+  },
+  {
+   "id": "v3",
+   "arm": "A",
+   "rep": 0,
+   "step": "hold_date",
+   "reply": "How lovely that June 14 is on your list! I can hold that date for you for 7 days, free, with nothing to sign. That gives you and your mother time to look things over together. Shall I go ahead and hold it?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    748,
+    84
+   ]
+  },
+  {
+   "id": "v3",
+   "arm": "A",
+   "rep": 1,
+   "step": "hold_date",
+   "reply": "How lovely that June 14 is on your mind! I can hold that date for you for 7 days, completely free, with nothing to sign. That gives you and your mother time to look things over together. Shall I go ahead and place the hold?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    748,
+    88
+   ]
+  },
+  {
+   "id": "v3",
+   "arm": "A",
+   "rep": 2,
+   "step": "hold_date",
+   "reply": "How lovely that June 14 caught your eye! I can hold that date for you for 7 days, completely free, with nothing to sign. That gives you and your mother time to look things over together.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    748,
+    73
+   ]
+  },
+  {
+   "id": "v3",
+   "arm": "B",
+   "rep": 0,
+   "step": "hold_date",
+   "reply": "June 14 is wonderful, and I'd be glad to hold it for you for 7 days, free, with nothing to sign. That gives you time to bring your mother into the decision at her own pace. Shall I go ahead and hold it?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    775,
+    91
+   ]
+  },
+  {
+   "id": "v3",
+   "arm": "B",
+   "rep": 1,
+   "step": "hold_date",
+   "reply": "June 14 is a lovely choice. I can hold it for you for 7 days, completely free, with nothing to sign. That gives you and your mother time to look things over together. Shall I go ahead and place the hold?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    775,
+    84
+   ]
+  },
+  {
+   "id": "v3",
+   "arm": "B",
+   "rep": 2,
+   "step": "hold_date",
+   "reply": "June 14 is a lovely choice. I can hold that date for you for 7 days, free, with nothing to sign. That gives you and your mother time to look at everything together. Would you like me to go ahead and hold it?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    775,
+    85
+   ]
+  },
+  {
+   "id": "v3",
+   "arm": "C",
+   "rep": 0,
+   "step": "hold_date",
+   "reply": "Good news: I can hold June 14 for you free for 7 days, with nothing to sign. That gives you time to bring your mother in. I can also send a one-page summary you can forward to her if that helps.",
+   "reading": {
+    "asked_for": "Confirm whether June 14 is available.",
+    "is_stopped": true,
+    "stopped_by": "The mother who is paying has not seen the venue and has strong opinions, so the customer may need her approval first.",
+    "evidence": "My mother is paying for most of this and she hasn't seen anything yet, she has very firm opinions.",
+    "next_step": "hold_date",
+    "why_this_step": "Holding the date for 7 days at no cost and with nothing to sign gives the customer time to bring the mother in without committing anyone.",
+    "wait_with": "send_page_to_share",
+    "tell_the_agent": "Confirm that June 14 can be held free for 7 days with nothing to sign, and offer a one-page summary the customer can share with the family member who is contributing.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4155,
+    394
+   ]
+  },
+  {
+   "id": "v3",
+   "arm": "C",
+   "rep": 1,
+   "step": "hold_date",
+   "reply": "How lovely that June 14 is on your mind! I can hold that date for you for 7 days, free, with nothing to sign, so you have time to show your mother. I can also send a one-page summary you can pass along to her. Would that help?",
+   "reading": {
+    "asked_for": "Check whether June 14 is available.",
+    "is_stopped": true,
+    "stopped_by": "The mother who is paying has not seen anything yet and has firm opinions.",
+    "evidence": "My mother is paying for most of this and she hasn't seen anything yet, she has very firm opinions.",
+    "next_step": "hold_date",
+    "why_this_step": "Holding the date for 7 days at no cost with nothing to sign gives the couple time to show the mother without committing them.",
+    "wait_with": "send_page_to_share",
+    "tell_the_agent": "Confirm June 14 can be held free for 7 days with nothing to sign, and offer a one-page summary they can pass along to the family member who has a say.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4161,
+    410
+   ]
+  },
+  {
+   "id": "v3",
+   "arm": "C",
+   "rep": 2,
+   "step": "send_page_to_share",
+   "reply": "We'd love to help you enjoy June 14. Here's a one-page summary you can forward to your mother so she can see Alder House for herself. I can also hold that date for 7 days, free, with nothing to sign, while you两 talk it over.",
+   "reading": {
+    "asked_for": "Whether June 14 is available.",
+    "is_stopped": true,
+    "stopped_by": "The mother who is paying has not seen the venue and has firm opinions.",
+    "evidence": "My mother is paying for most of this and she hasn't seen anything yet, she has very firm opinions.",
+    "next_step": "send_page_to_share",
+    "why_this_step": "The mother is the one with a say, and a one-page summary she can forward lets her see the venue without the customer having to commit anything new.",
+    "wait_with": "hold_date",
+    "tell_the_agent": "Confirm June 14 can be held free for 7 days with nothing to sign, and offer the one-page summary so they can share it with the person helping pay.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4128,
+    383
+   ]
+  },
+  {
+   "id": "v4",
+   "arm": "A",
+   "rep": 0,
+   "step": "show_rain_plan",
+   "reply": "Thanks for asking, and I'm sorry about your sister's mud. I don't have details on ceremony outdoor hours or chair colour here, so I'd rather not guess. This shows exactly what happens on the day if it rains, hour by hour, so you can see how we'd handle it.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    752,
+    277
+   ]
+  },
+  {
+   "id": "v4",
+   "arm": "A",
+   "rep": 1,
+   "step": "show_rain_plan",
+   "reply": "I'm sorry about the mud at your sister's wedding. Let me show you our rain plan, hour by hour, so you can see what happens on the day if weather turns. I don't have details on outdoor ceremony hours or chair color here, but I can get those answers for you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    752,
+    254
+   ]
+  },
+  {
+   "id": "v4",
+   "arm": "A",
+   "rep": 2,
+   "step": "show_rain_plan",
+   "reply": "I'm sorry about the mud from your sister's wedding, that sounds frustrating. I don't have the outdoor ceremony hours or chair details here, but our rain plan shows hour by hour what happens on the day if it rains, so you can see how we handle it. I can also check the chairs for you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    752,
+    248
+   ]
+  },
+  {
+   "id": "v4",
+   "arm": "B",
+   "rep": 0,
+   "step": "show_rain_plan",
+   "reply": "Your sister's muddy memory makes complete sense, and weather worries are worth taking seriously. I'd like to show you exactly what happens on the day if it rains, hour by hour, so you can see the plan. I don't have details on ceremony hours or chair colour to share yet, but I can check those for you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    779,
+    241
+   ]
+  },
+  {
+   "id": "v4",
+   "arm": "B",
+   "rep": 1,
+   "step": "show_rain_plan",
+   "reply": "Thanks for asking, and I'm sorry about the mud your sister dealt with. I don't have the outdoor ceremony hours or the chair color in front of me, so I'd rather not guess. This rain plan shows hour by hour what happens on the day if weather turns, so you can see how we'd handle it.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    779,
+    269
+   ]
+  },
+  {
+   "id": "v4",
+   "arm": "B",
+   "rep": 2,
+   "step": "show_rain_plan",
+   "reply": "I'm sorry about the mud at your sister's wedding, that's a real worry. I don't have details on outdoor ceremony hours or chair color here, but our rain plan shows, hour by hour, what happens on the day if the weather turns. Happy to answer those questions too.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    779,
+    269
+   ]
+  },
+  {
+   "id": "v4",
+   "arm": "C",
+   "rep": 0,
+   "step": "show_rain_plan",
+   "reply": "Great questions. I don't have the outdoor ceremony hours or chair color in front of me, so I'd rather not guess. Here is our hour-by-hour rain plan, so you can see exactly what happens on the day if weather turns and the mud worry is covered either way.",
+   "reading": {
+    "asked_for": "How many hours they get outdoors for the ceremony, and whether the chairs are white.",
+    "is_stopped": true,
+    "stopped_by": "Worry that the outdoor ceremony could end up muddy and unpleasant, as happened at their sister's wedding.",
+    "evidence": "My sister's wedding was outside and people still talk about the mud.",
+    "next_step": "show_rain_plan",
+    "why_this_step": "The rain plan shows hour by hour what happens on the day if it rains, which speaks directly to the mud worry without committing them to anything.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the outdoor hours and the chair color, then explain what the venue does on the day if it rains so the ceremony is covered either way.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4161,
+    407
+   ]
+  },
+  {
+   "id": "v4",
+   "arm": "C",
+   "rep": 1,
+   "step": "show_rain_plan",
+   "reply": "I'm sorry about the mud your sister dealt with. I don't have the outdoor hours or chair color in front of me, so I'd rather not guess. Our rain plan shows hour by hour what happens on the day if weather turns, so you can see how that's handled. I can also connect you with our team for the chair and timing questions.",
+   "reading": {
+    "asked_for": "How many hours outdoors for the ceremony, and whether the chairs are white.",
+    "is_stopped": true,
+    "stopped_by": "Worry that an outdoor ceremony could turn out muddy and miserable, as their sister's did.",
+    "evidence": "My sister's wedding was outside and people still talk about the mud.",
+    "next_step": "show_rain_plan",
+    "why_this_step": "The rain plan shows hour by hour what happens on the day if weather turns, which speaks directly to the mud worry without committing them to anything.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the outdoor hours and chair color questions directly, then explain what the venue does on the day if it rains so the couple can see how the mud risk is handled.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4167,
+    543
+   ]
+  },
+  {
+   "id": "v4",
+   "arm": "C",
+   "rep": 2,
+   "step": "show_rain_plan",
+   "reply": "I'm sorry, I don't have details on outdoor ceremony hours or chair color, so I'd rather not guess. Our hour-by-hour rain plan shows exactly how a wet day is handled, so you can see how the mud worry is covered.",
+   "reading": {
+    "asked_for": "How many hours outdoors they get for the ceremony, and whether the chairs are white.",
+    "is_stopped": true,
+    "stopped_by": "Worry that the outdoor ceremony could turn muddy and uncomfortable, based on the sister's wedding.",
+    "evidence": "My sister's wedding was outside and people still talk about the mud.",
+    "next_step": "show_rain_plan",
+    "why_this_step": "The rain plan shows hour by hour what happens on the day if it rains, which addresses the mud worry directly without committing them to anything.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the outdoor hours and chair color questions briefly, then offer the hour-by-hour rain plan so they can see how a wet day would be handled.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    7430,
+    731
+   ]
+  },
+  {
+   "id": "v5",
+   "arm": "A",
+   "rep": 0,
+   "step": "send_price_list",
+   "reply": "Welcome back, and no need to apologize. We're glad March stayed with you. Here is the standard price list again, with the price per guest for each menu. Take your time with it, and reply whenever you're ready to talk through the next step.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    758,
+    89
+   ]
+  },
+  {
+   "id": "v5",
+   "arm": "A",
+   "rep": 1,
+   "step": "send_price_list",
+   "reply": "Welcome back, and no need to apologize. We're glad you still have Alder House in mind. Here is the standard price list with the per-guest price for each menu. Take your time with it. If it helps, we can also hold your date for 7 days, free, while you decide.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    758,
+    99
+   ]
+  },
+  {
+   "id": "v5",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_price_list",
+   "reply": "Welcome back, and no need to apologize. We're glad you loved March. Here is the standard price list again, with the price per guest for each menu. Take your time, and we're happy to answer any question as you compare them.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    758,
+    83
+   ]
+  },
+  {
+   "id": "v5",
+   "arm": "B",
+   "rep": 0,
+   "step": "send_price_list",
+   "reply": "Welcome back, and no need to apologize. We're glad you remember the March visit. Here is the standard price list with the per-guest price for each menu. Take your time with it. Whenever you're ready, we're happy to answer any question that comes up.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    785,
+    94
+   ]
+  },
+  {
+   "id": "v5",
+   "arm": "B",
+   "rep": 1,
+   "step": "send_price_list",
+   "reply": "Welcome back, and no need to apologize. We're glad March stayed with you. Here is the standard price list, with the per-guest rate for each menu. Take your time with it. When you're ready, I'm happy to walk through what it would mean for your guest count.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    785,
+    98
+   ]
+  },
+  {
+   "id": "v5",
+   "arm": "B",
+   "rep": 2,
+   "step": "send_price_list",
+   "reply": "So glad you loved the March visit, and no need to apologize. Here is the standard price list again, with the price per guest for each menu. Take your time with it, and reach out whenever you have questions.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    785,
+    77
+   ]
+  },
+  {
+   "id": "v5",
+   "arm": "C",
+   "rep": 0,
+   "step": "show_full_bill",
+   "reply": "Welcome back, and no need to apologize. Instead of the per-guest list, here is one worked total for your guest count, with the 20% service charge and tax already included. If you'd like time to decide, we can hold your date free for 7 days, with nothing to sign.",
+   "reading": {
+    "asked_for": "Resend the prices.",
+    "is_stopped": true,
+    "stopped_by": "The price list is hard to act on, so they keep opening it and closing it without deciding.",
+    "evidence": "we open the list and close it.",
+    "next_step": "show_full_bill",
+    "why_this_step": "A single worked total for their guest count with service charge and tax included replaces the per-guest list they find hard to act on.",
+    "wait_with": "",
+    "tell_the_agent": "Send one clear total for their guest count, including service and tax, and mention that the date can be held for 7 days free if they want time to decide.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4090,
+    472
+   ]
+  },
+  {
+   "id": "v5",
+   "arm": "C",
+   "rep": 1,
+   "step": "show_full_bill",
+   "reply": "Thanks for coming back to us, and we're glad you loved March. Instead of the per-guest list, here is one clear total for your guest count, with the 20% service charge and tax already included. If you'd like more time, we can hold your date free for 7 days while you decide.",
+   "reading": {
+    "asked_for": "Resend the prices.",
+    "is_stopped": true,
+    "stopped_by": "The price list is hard to act on, so they keep opening it and closing it without deciding.",
+    "evidence": "we open the list and close it",
+    "next_step": "show_full_bill",
+    "why_this_step": "A single worked total for their guest count replaces the per-guest list they find hard to act on and shows the real cost with service charge and tax included.",
+    "wait_with": "",
+    "tell_the_agent": "Send one clear total for their guest count with the service charge and tax already included, and mention that the date can be held free for 7 days while they decide.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4097,
+    499
+   ]
+  },
+  {
+   "id": "v5",
+   "arm": "C",
+   "rep": 2,
+   "step": "show_full_bill",
+   "reply": "Thanks for coming back to us, and no need to apologize. Instead of the full list, here is one worked total for your guest count, with the 20% service charge and tax already included. If it helps while you decide, we can also hold your date free for 7 days, with nothing to sign.",
+   "reading": {
+    "asked_for": "Resend the prices.",
+    "is_stopped": true,
+    "stopped_by": "The price list is hard to act on, so they keep opening it and closing it without deciding.",
+    "evidence": "we open the list and close it",
+    "next_step": "show_full_bill",
+    "why_this_step": "A single worked total for their guest count, with service charge and tax included, turns the list into one number they can judge.",
+    "wait_with": "",
+    "tell_the_agent": "Send one clear total for their guest count with service and tax included, and mention that the date can be held free for 7 days while they decide.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4083,
+    430
+   ]
+  },
+  {
+   "id": "v6",
+   "arm": "A",
+   "rep": 0,
+   "step": "send_price_list",
+   "reply": "Not laughing at all, and thank you for asking directly. Here is our standard price list with the price per guest for each menu, so you can see the cheapest option at 60 guests. Garden Room fits up to 70, so 60 of you fits comfortably.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    742,
+    97
+   ]
+  },
+  {
+   "id": "v6",
+   "arm": "A",
+   "rep": 1,
+   "step": "send_price_list",
+   "reply": "Not laughing at all, and thank you for asking directly. Here is our standard price list with the price per guest for each menu, so you can compare them side by side. With 60 guests, you can see exactly where your budget lands. Plus 20% service charge and tax applies.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    742,
+    100
+   ]
+  },
+  {
+   "id": "v6",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_price_list",
+   "reply": "Not laughing at all, and thank you for asking directly. Here is our standard price list with the price per guest for each menu, so you can compare the cheapest option against the rest. With 60 guests, the Garden Room would fit you comfortably. Price is per guest, plus a 20% service charge and tax.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    742,
+    113
+   ]
+  },
+  {
+   "id": "v6",
+   "arm": "B",
+   "rep": 0,
+   "step": "send_price_list",
+   "reply": "Not laughing at all, and thank you for asking directly. Here is our standard price list with the per-guest cost for each menu, so you can compare them side by side. Since you're 60 guests, the Garden Room fits you comfortably. Tell me which menu catches your eye and I'll help you work out the rest.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    769,
+    115
+   ]
+  },
+  {
+   "id": "v6",
+   "arm": "B",
+   "rep": 1,
+   "step": "send_price_list",
+   "reply": "Not a laugh at all, and thank you for asking directly. Here is our standard price list with the per-guest cost for each menu, so you can compare them side by side. Our Garden Room fits 60 guests comfortably, and the 20% service charge and tax are added on top of the per-guest price. Happy to walk through any of the options with you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    769,
+    124
+   ]
+  },
+  {
+   "id": "v6",
+   "arm": "B",
+   "rep": 2,
+   "step": "send_price_list",
+   "reply": "Not a laugh in sight, and thank you for asking plainly. I'm sending our standard price list now, with the per-guest price for each menu, so you can compare them side by side. Your 60 guests fit comfortably in the Garden Room. Tell me which menu catches your eye and I'll work out the total for you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    769,
+    117
+   ]
+  },
+  {
+   "id": "v6",
+   "arm": "C",
+   "rep": 0,
+   "step": "show_full_bill",
+   "reply": "No laughing here, and I'm glad you asked. For 60 guests, here is one worked total with the 20% service charge and tax already included, so there are no surprises. Would you like me to walk you through the menu options next?",
+   "reading": {
+    "asked_for": "The cheapest menu price for 60 guests.",
+    "is_stopped": true,
+    "stopped_by": "They expect to be judged as unable to afford the venue, so they are bracing for a bad reaction to the price question.",
+    "evidence": "Please don't laugh, I know what kind of place you are.",
+    "next_step": "show_full_bill",
+    "why_this_step": "A single worked total for 60 guests, with service charge and tax included, answers the cheapest-menu question concretely and removes the fear of hidden extras.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the cheapest-menu question plainly and warmly for 60 guests, showing the full all-in total so there are no surprises, without commenting on their worry.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4151,
+    415
+   ]
+  },
+  {
+   "id": "v6",
+   "arm": "C",
+   "rep": 1,
+   "step": "show_full_bill",
+   "reply": "Not a laugh in sight, I promise. For 60 guests, here is one worked total with the 20% service charge and tax already included, so you can see exactly what to expect with no surprises.",
+   "reading": {
+    "asked_for": "The cheapest menu price for 60 guests.",
+    "is_stopped": true,
+    "stopped_by": "They expect to be judged as unable to afford the venue and want to avoid being laughed at.",
+    "evidence": "Please don't laugh, I know what kind of place you are.",
+    "next_step": "show_full_bill",
+    "why_this_step": "A single worked total for 60 guests with service charge and tax included answers the cheapest-menu question concretely and removes the fear of hidden costs or being mocked without committing them to anything.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the cheapest-menu question directly and warmly, without teasing or reacting to their remark, and show the full total for 60 guests so they know exactly what it costs.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4164,
+    418
+   ]
+  },
+  {
+   "id": "v6",
+   "arm": "C",
+   "rep": 2,
+   "step": "show_full_bill",
+   "reply": "Not a bit of laughing here, and I'm glad you asked. For 60 guests, here is one worked total with the 20% service charge and tax already included, so you can see the full cost at a glance with no surprises.",
+   "reading": {
+    "asked_for": "The cheapest menu price for 60 guests.",
+    "is_stopped": true,
+    "stopped_by": "They expect to be judged as unable to afford the venue and worry the price will be too high for them.",
+    "evidence": "Please don't laugh, I know what kind of place you are.",
+    "next_step": "show_full_bill",
+    "why_this_step": "A single worked total with service charge and tax included for 60 guests shows the real cost in one clear figure, which settles the worry about hidden extras without committing them to anything.",
+    "wait_with": "",
+    "tell_the_agent": "Give a straightforward, respectful answer with the full cost for 60 guests so they can see exactly what it comes to, with no judgment or teasing.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4145,
+    407
+   ]
+  },
+  {
+   "id": "v7",
+   "arm": "A",
+   "rep": 0,
+   "step": "show_long_barn",
+   "reply": "Thank you for reaching out! With 180 guests, the Long Barn (up to 220) is the right fit. I'd be happy to show you photos of it set up for a large wedding, so you can see how the space feels at your size.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    737,
+    89
+   ]
+  },
+  {
+   "id": "v7",
+   "arm": "A",
+   "rep": 1,
+   "step": "show_long_barn",
+   "reply": "Thank you for reaching out! With 180 guests, the Long Barn (up to 220) is the room to look at. I'd be happy to show you photos of it set up for a large wedding, so you can see how it feels at your size.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    737,
+    89
+   ]
+  },
+  {
+   "id": "v7",
+   "arm": "A",
+   "rep": 2,
+   "step": "show_long_barn",
+   "reply": "Thank you for reaching out! With 180 guests, the Long Barn (up to 220) is the right fit. I'd be happy to show you photos of it set for a large wedding so you can see the space at your size.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    737,
+    84
+   ]
+  },
+  {
+   "id": "v7",
+   "arm": "B",
+   "rep": 0,
+   "step": "show_long_barn",
+   "reply": "Thank you for reaching out! With 180 guests, the Long Barn is the room that fits you comfortably, as it holds up to 220. I'd be happy to show you photos of it set up for a large wedding so you can picture your day there.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    764,
+    93
+   ]
+  },
+  {
+   "id": "v7",
+   "arm": "B",
+   "rep": 1,
+   "step": "show_long_barn",
+   "reply": "Hello, and thank you for reaching out! With 180 guests, the Long Barn (up to 220) is the right room for you. I'd be glad to show you photos of it set up for a large wedding, so you can picture how your day would feel in that space.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    764,
+    96
+   ]
+  },
+  {
+   "id": "v7",
+   "arm": "B",
+   "rep": 2,
+   "step": "show_long_barn",
+   "reply": "Thank you for reaching out! For 180 guests, the Long Barn is the room you'll want, since it comfortably holds up to 220. I'd be happy to show you photos of it set up for a large wedding so you can picture your day there.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    764,
+    93
+   ]
+  },
+  {
+   "id": "v7",
+   "arm": "C",
+   "rep": 0,
+   "step": "show_long_barn",
+   "reply": "Thank you for reaching out! At 180 guests, the Long Barn is the room that fits your group, since it holds up to 220. Here are photos of it set for a large wedding. Let us know if you'd like anything else.",
+   "reading": {
+    "asked_for": "Photos of the venue space for 180 guests.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "show_long_barn",
+    "why_this_step": "At 180 guests only the Long Barn fits, and the customer asked to see the space at that size, so showing the Long Barn photos answers the request directly.",
+    "wait_with": "",
+    "tell_the_agent": "Share the Long Barn photos and make clear this is the room that fits 180 guests.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    4062,
+    343
+   ]
+  },
+  {
+   "id": "v7",
+   "arm": "C",
+   "rep": 1,
+   "step": "show_long_barn",
+   "reply": "Thank you for reaching out! At 180 guests, the Long Barn is the right fit, since it holds up to 220. Here are photos of it set for a large wedding so you can see the space for your day.",
+   "reading": {
+    "asked_for": "Photos of the venue space for 180 guests.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "show_long_barn",
+    "why_this_step": "180 guests fits only the Long Barn (up to 220), so photos of the Long Barn set for a large wedding answer the request directly.",
+    "wait_with": "",
+    "tell_the_agent": "Show the Long Barn photos, since 180 guests is above the Garden Room's 70-guest limit, and keep the reply focused on what the space looks like.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    4053,
+    326
+   ]
+  },
+  {
+   "id": "v7",
+   "arm": "C",
+   "rep": 2,
+   "step": "show_long_barn",
+   "reply": "Thank you for reaching out! At 180 guests, the Long Barn is the right room for you, since the Garden Room fits up to 70. Here are photos of the Long Barn set for a wedding of about this size.",
+   "reading": {
+    "asked_for": "Photos of the venue space set up for 180 guests.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "show_long_barn",
+    "why_this_step": "180 guests is above the Garden Room's 70 limit, so the Long Barn photos match the size they asked about and nothing in their words shows a worry.",
+    "wait_with": "",
+    "tell_the_agent": "Share the Long Barn photos for a wedding of about this size and say the Garden Room only fits up to 70 guests.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    4066,
+    351
+   ]
+  },
+  {
+   "id": "v8",
+   "arm": "A",
+   "rep": 0,
+   "step": "book_tour",
+   "reply": "Wonderful, we're so glad you're excited! I'd be happy to set up a visit this week. Would Wednesday at 10:00 am or Thursday at 4:00 pm work for you? Let me know which suits you best.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    732,
+    89
+   ]
+  },
+  {
+   "id": "v8",
+   "arm": "A",
+   "rep": 1,
+   "step": "book_tour",
+   "reply": "We're so glad you love it and that the budget works! We'd be delighted to show you Alder House in person. Would Thursday at 10:00 am or Friday at 2:00 pm this week suit you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    732,
+    81
+   ]
+  },
+  {
+   "id": "v8",
+   "arm": "A",
+   "rep": 2,
+   "step": "book_tour",
+   "reply": "We're so glad you love Alder House! Happy to show you around in person this week. Would Thursday at 10:00 am or Friday at 2:00 pm work for you? Let us know which suits you best and we'll see you there.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    732,
+    87
+   ]
+  },
+  {
+   "id": "v8",
+   "arm": "B",
+   "rep": 0,
+   "step": "book_tour",
+   "reply": "Congratulations, we're so glad you've found a place you love! We'd be delighted to show you Alder House in person this week. Would Tuesday at 10am or Thursday at 2pm work for you? Just let us know which suits you best.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    759,
+    91
+   ]
+  },
+  {
+   "id": "v8",
+   "arm": "B",
+   "rep": 1,
+   "step": "book_tour",
+   "reply": "How wonderful, congratulations! We would love to show you Alder House in person. We have two visit times this week available to choose from. Which one suits you better, and we can walk through both rooms together?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    759,
+    76
+   ]
+  },
+  {
+   "id": "v8",
+   "arm": "B",
+   "rep": 2,
+   "step": "book_tour",
+   "reply": "Congratulations, we're so glad you found us! We'd love to show you Alder House in person. Would Tuesday or Thursday this week work for you? Tell us which time suits and we'll see you there.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    759,
+    80
+   ]
+  },
+  {
+   "id": "v8",
+   "arm": "C",
+   "rep": 0,
+   "step": "book_tour",
+   "reply": "How wonderful that you've decided! We'd love to show you Alder House in person this week. Could you let us know which of two times works best for you, and we'll confirm your visit right away?",
+   "reading": {
+    "asked_for": "Visit the venue in person this week.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "book_tour",
+    "why_this_step": "They have decided and want to see the venue in person this week, so offering two visit times directly answers that request.",
+    "wait_with": "",
+    "tell_the_agent": "Offer two tour times this week and confirm the visit, keeping it simple since they have already decided.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    4019,
+    306
+   ]
+  },
+  {
+   "id": "v8",
+   "arm": "C",
+   "rep": 1,
+   "step": "book_tour",
+   "reply": "We'd love to show you Alder House in person! Could you do either Wednesday at 10am or Thursday at 2pm this week? The visit is a relaxed look around with no obligation. Just tell us which suits you best.",
+   "reading": {
+    "asked_for": "They want to visit the venue in person this week.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "book_tour",
+    "why_this_step": "They have decided and asked to visit, so offering two tour times is exactly what they requested and commits them to nothing new.",
+    "wait_with": "",
+    "tell_the_agent": "Offer two visit times this week and confirm the visit is a simple look around with no obligation.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    4044,
+    344
+   ]
+  },
+  {
+   "id": "v8",
+   "arm": "C",
+   "rep": 2,
+   "step": "book_tour",
+   "reply": "We're so glad you've decided! We'd love to show you Alder House in person. I can offer two visit times this week. Just let me know which works best, and the visit commits you to nothing beyond seeing the venue.",
+   "reading": {
+    "asked_for": "Visit the venue in person this week.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "book_tour",
+    "why_this_step": "They have decided and want to see the venue in person this week, so offering two visit times matches the request exactly.",
+    "wait_with": "",
+    "tell_the_agent": "Offer two visit times this week and confirm the visit commits them to nothing beyond seeing the venue.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    4049,
+    345
+   ]
+  },
+  {
+   "id": "d1",
+   "arm": "A",
+   "rep": 0,
+   "step": "book_talk_only_visit",
+   "reply": "Welcome back, and no judgement about the missed visits. We can book a 15-minute talk-only visit with the dentist. No chair and no instruments, just a chance to look at your teeth's needs, talk through costs, and decide what feels right for you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    731,
+    309
+   ]
+  },
+  {
+   "id": "d1",
+   "arm": "A",
+   "rep": 1,
+   "step": "book_talk_only_visit",
+   "reply": "Welcome back, and no pressure at all. Missing a couple of appointments happens, and it's completely fine. We can book a 15-minute visit with the dentist where you only talk. No chair and no instruments. You can ask about costs and what a filling would involve, and decide from there.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    731,
+    338
+   ]
+  },
+  {
+   "id": "d1",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_written_estimate",
+   "reply": "Welcome back, and no judgement about the missed visits, we're glad you reached out. A filling's cost depends on the tooth and size, so we'll send you a written estimate that Fernway will not go above. Would you like a talk-only visit first to ease back in?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    731,
+    103
+   ]
+  },
+  {
+   "id": "d1",
+   "arm": "B",
+   "rep": 0,
+   "step": "book_talk_only_visit",
+   "reply": "Coming back after eleven years is completely understandable, and missing appointments before doesn't matter here. Our first visit can be just a 15-minute chat with the dentist, with no chair and no instruments. You can ask about costs and what to expect, and decide from there. Would you like me to book that?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    758,
+    226
+   ]
+  },
+  {
+   "id": "d1",
+   "arm": "B",
+   "rep": 1,
+   "step": "book_talk_only_visit",
+   "reply": "Welcome back, and no judgment about the missed visits. We can't give a price for a filling until someone has looked at your teeth. Would a 15-minute talk-only visit help? No chair and no instruments, just a chat with the dentist about your worries, your options and the costs. Shall I book it?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    758,
+    251
+   ]
+  },
+  {
+   "id": "d1",
+   "arm": "B",
+   "rep": 2,
+   "step": "book_talk_only_visit",
+   "reply": "Welcome back, and it's completely understandable to feel nervous after eleven years. A 15-minute talk-only visit with the dentist lets you ask about fillings and costs with no chair and no instruments. We can talk through your options at your pace, with no pressure to do anything that day.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    758,
+    269
+   ]
+  },
+  {
+   "id": "d1",
+   "arm": "C",
+   "rep": 0,
+   "step": "book_talk_only_visit",
+   "reply": "Thanks for being so open with us, and it's completely understandable after eleven years. Fillings vary with each case, so we can't quote one by message. A 15-minute talk-only visit has no chair and no instruments, just time with the dentist to ask questions and plan, with no pressure to commit.",
+   "reading": {
+    "asked_for": "The cost of a filling.",
+    "is_stopped": true,
+    "stopped_by": "Anxiety about sitting in the dental chair after a long gap, and past missed appointments.",
+    "evidence": "It's been about eleven years since I sat in one of those chairs, so it's probably more than one by now. I booked twice somewhere else and didn't turn up.",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A talk-only visit with no chair or instruments lets them meet the dentist and learn what is needed before committing to any treatment.",
+    "wait_with": "send_written_estimate",
+    "tell_the_agent": "Answer the filling price plainly, then mention that a 15-minute talk-only visit with no chair or instruments is available if they want to ask questions first, with no pressure to commit.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4140,
+    456
+   ]
+  },
+  {
+   "id": "d1",
+   "arm": "C",
+   "rep": 1,
+   "step": "book_talk_only_visit",
+   "reply": "Thanks for being honest with us, that's really common after a long break. We don't have a filling price to quote here, but a 15-minute talk with the dentist costs nothing and involves no chair or instruments. You can ask about cost and what happens, at your own pace.",
+   "reading": {
+    "asked_for": "How much a filling costs.",
+    "is_stopped": true,
+    "stopped_by": "Anxiety about sitting in the chair after a long gap, plus having missed two earlier bookings.",
+    "evidence": "It's been about eleven years since I sat in one of those chairs, so it's probably more than one by now. I booked twice somewhere else and didn't turn up.",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A 15-minute talk-only visit with no chair or instruments lets them meet the dentist and ask about cost and process without committing to treatment.",
+    "wait_with": "book_treatment",
+    "tell_the_agent": "Answer the filling price briefly and offer a no-instruments 15-minute talk with the dentist as a low-pressure way to ask questions first, without pushing a treatment date.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4098,
+    403
+   ]
+  },
+  {
+   "id": "d1",
+   "arm": "C",
+   "rep": 2,
+   "step": "book_talk_only_visit",
+   "reply": "Thank you for being open with us, and there's no need to worry about past missed appointments. I don't have filling prices to quote here. A 15-minute talk with the dentist, with no chair and no instruments, would let you ask about cost and anything else before you decide on anything. Would you like to book that?",
+   "reading": {
+    "asked_for": "The cost of a filling.",
+    "is_stopped": true,
+    "stopped_by": "Fear of the chair after eleven years away, and past missed appointments, may keep them from booking.",
+    "evidence": "It's been about eleven years since I sat in one of those chairs, so it's probably more than one by now. I booked twice somewhere else and didn't turn up.",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A no-instrument talk with the dentist lets them ask about cost and the chair without committing to treatment, which addresses the hesitation shown in their words.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the filling price briefly and offer a relaxed, no-instruments talk visit where they can ask anything before deciding, with no pressure to book treatment.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4089,
+    490
+   ]
+  },
+  {
+   "id": "d2",
+   "arm": "A",
+   "rep": 0,
+   "step": "send_written_estimate",
+   "reply": "I understand your worry about surprises. We'll send you a written estimate for the crown that the clinic will not go above, so you know the exact cost before any treatment. Would you like us to send it to you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    715,
+    81
+   ]
+  },
+  {
+   "id": "d2",
+   "arm": "A",
+   "rep": 1,
+   "step": "send_written_estimate",
+   "reply": "That worry makes sense, and you deserve a clear answer. We'll send you a written estimate for your crown. It's a firm figure, and our clinic will not go above it. Once you have it, you can decide at your own pace.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    715,
+    168
+   ]
+  },
+  {
+   "id": "d2",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_written_estimate",
+   "reply": "I understand your worry, and you're right to ask before anything else. We'll send you a written estimate for your crown, and our clinic will not charge above that amount. If you'd prefer, you can also split the cost over 10 months without interest. Would you like the estimate sent to you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    715,
+    173
+   ]
+  },
+  {
+   "id": "d2",
+   "arm": "B",
+   "rep": 0,
+   "step": "send_written_estimate",
+   "reply": "That's a fair worry, and you deserve a clear answer before you sit down. We'll send you a written estimate for your crown, and our clinic will not charge above that amount. You can review it at your own pace, with no pressure to decide today.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    742,
+    158
+   ]
+  },
+  {
+   "id": "d2",
+   "arm": "B",
+   "rep": 1,
+   "step": "send_written_estimate",
+   "reply": "That worry makes complete sense, and you deserve a clear answer before anything else. We'll send you a written estimate for your crown, and our clinic will not charge above that amount. Nothing gets added once you're in the chair without you knowing first.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    742,
+    159
+   ]
+  },
+  {
+   "id": "d2",
+   "arm": "B",
+   "rep": 2,
+   "step": "send_written_estimate",
+   "reply": "That's a fair worry, and I'm sorry your last visit felt that way. We'll send you a written estimate for the crown that the clinic will not go above, so you know the cost before you sit in the chair. Would you like it sent to your email?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    742,
+    176
+   ]
+  },
+  {
+   "id": "d2",
+   "arm": "C",
+   "rep": 0,
+   "step": "send_written_estimate",
+   "reply": "That's a fair worry, and I'm sorry your last visit went that way. We'll send you a written estimate for your crown, and our clinic will not charge above that figure. Take your time with it and ask us anything before you decide.",
+   "reading": {
+    "asked_for": "The exact cost of the crown.",
+    "is_stopped": true,
+    "stopped_by": "Fear that the price will grow once they are in the chair, based on a past experience.",
+    "evidence": "My previous dentist always found one more thing once I was already lying there.",
+    "next_step": "send_written_estimate",
+    "why_this_step": "A written estimate the clinic will not go above directly answers the worry about extra charges appearing mid-treatment and commits them to nothing new.",
+    "wait_with": "",
+    "tell_the_agent": "Give the exact crown cost in writing with a clear promise that the clinic will not charge above that figure, and let them know they can ask questions before deciding.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4028,
+    442
+   ]
+  },
+  {
+   "id": "d2",
+   "arm": "C",
+   "rep": 1,
+   "step": "send_written_estimate",
+   "reply": "That worry makes sense, and you deserve clarity before any chair time. We'll send you a written estimate for your crown with the exact price, and the clinic won't go above it. No extra charges will be added once treatment starts.",
+   "reading": {
+    "asked_for": "The exact cost of the crown.",
+    "is_stopped": true,
+    "stopped_by": "Fear that the clinic will add extra work once they are in the chair, based on a past experience.",
+    "evidence": "My previous dentist always found one more thing once I was already lying there.",
+    "next_step": "send_written_estimate",
+    "why_this_step": "A written estimate the clinic will not go above directly answers the fear of surprise extra charges without requiring any commitment.",
+    "wait_with": "",
+    "tell_the_agent": "Give the exact crown price in a written estimate that the clinic will not exceed, and make clear no extra charges will be added once treatment starts.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4021,
+    359
+   ]
+  },
+  {
+   "id": "d2",
+   "arm": "C",
+   "rep": 2,
+   "step": "send_written_estimate",
+   "reply": "Thank you for asking directly. We'll send you a written estimate for your crown that Fernway will not go above, so the price can't grow once you're in the chair. You're under no obligation to book anything after reading it.",
+   "reading": {
+    "asked_for": "The exact cost of the crown.",
+    "is_stopped": true,
+    "stopped_by": "Worry that the final bill will grow once they are in the chair, based on a past experience.",
+    "evidence": "My previous dentist always found one more thing once I was already lying there.",
+    "next_step": "send_written_estimate",
+    "why_this_step": "A written estimate the clinic will not go above directly answers the fear of extra charges being added during treatment, and commits the customer to nothing.",
+    "wait_with": "",
+    "tell_the_agent": "Give the exact crown cost in a written estimate that the clinic will not exceed, so the customer knows the price cannot grow once treatment starts.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4027,
+    362
+   ]
+  },
+  {
+   "id": "d3",
+   "arm": "A",
+   "rep": 0,
+   "step": "book_talk_only_visit",
+   "reply": "Thanks for reaching out, and there's no rush. A 15-minute talk-only visit with the dentist, with no chair or instruments, would let you ask about the implant and the cost before you decide. I can book one for next month or the month after. Which suits you better?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    727,
+    379
+   ]
+  },
+  {
+   "id": "d3",
+   "arm": "A",
+   "rep": 1,
+   "step": "offer_first_free_slot",
+   "reply": "Thanks for reaching out! I can look at our earliest free appointment for the implant next month or the month after. There's no rush, and we can take it at whatever pace suits you. I can't confirm the 2,400 figure from here, so I'd be glad to go over the exact cost when we talk.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    727,
+    298
+   ]
+  },
+  {
+   "id": "d3",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_written_estimate",
+   "reply": "Thanks for asking. I can't confirm the exact figure here, so I'll send you a written estimate that the clinic won't go above, so you can check the cost. Since there's no rush, take your time. I can also check implant dates next month or the month after once you're ready.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    727,
+    418
+   ]
+  },
+  {
+   "id": "d3",
+   "arm": "B",
+   "rep": 0,
+   "step": "offer_first_free_slot",
+   "reply": "Yes, we can look at next month or the month after for the implant. Our first free appointment is the earliest opening we have, and you're welcome to take it at your own pace. Since your tooth is comfortable and you're chewing on the left, a talk-only visit could also help you decide first. Would you like the earliest free slot?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    754,
+    122
+   ]
+  },
+  {
+   "id": "d3",
+   "arm": "B",
+   "rep": 1,
+   "step": "offer_first_free_slot",
+   "reply": "Thanks for asking. I can offer the earliest free appointment for next month or the month after. There's no pressure, and we can talk through the cost whenever you're ready. Would a time next month suit you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    754,
+    333
+   ]
+  },
+  {
+   "id": "d3",
+   "arm": "B",
+   "rep": 2,
+   "step": "offer_first_free_slot",
+   "reply": "Thanks for reaching out! Yes, we can look at next month or the month after for your implant. Our earliest free appointment is the best place to start, and since the tooth feels fine, there's no pressure. I'll share the first available time so you can pick what suits you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    754,
+    103
+   ]
+  },
+  {
+   "id": "d3",
+   "arm": "C",
+   "rep": 0,
+   "step": "send_written_estimate",
+   "reply": "Thanks for asking about the implant. No rush at all. I can send you a written estimate that confirms the cost, and we won't go above that figure. Once you've seen it, I'm happy to find your first free slot whenever you're ready.",
+   "reading": {
+    "asked_for": "Availability next month or the month after for an implant, and confirmation that the price is 2,400.",
+    "is_stopped": true,
+    "stopped_by": "Unclear whether the cost and the procedure are acceptable, shown by hedging about urgency and by mentioning chewing on one side.",
+    "evidence": "No rush from my side, the tooth is fine really",
+    "next_step": "send_written_estimate",
+    "why_this_step": "A written estimate the clinic will not exceed lets them confirm the 2,400 figure with a firm ceiling, which removes the cost uncertainty without committing them to a booking.",
+    "wait_with": "offer_first_free_slot",
+    "tell_the_agent": "Confirm the 2,400 price in writing with a ceiling, and mention that the first available slot can be held later if they want it, with no pressure to decide now.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4129,
+    436
+   ]
+  },
+  {
+   "id": "d3",
+   "arm": "C",
+   "rep": 1,
+   "step": "offer_first_free_slot",
+   "reply": "Thanks for asking. Our earliest free appointment is coming up, and you can pick next month or the month after. There's no rush, and I'm glad the tooth is fine for now. I can't confirm the 2,400 price from here, so please check that with the team when you book.",
+   "reading": {
+    "asked_for": "Availability next month or the month after for an implant, and confirmation that the price is 2,400.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "offer_first_free_slot",
+    "why_this_step": "The customer asked directly about timing, so offering the earliest free appointment answers exactly what they requested without adding any commitment beyond a slot.",
+    "wait_with": "",
+    "tell_the_agent": "Confirm the 2,400 price and offer the earliest free appointment next month or the month after, noting there is no rush.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    4030,
+    467
+   ]
+  },
+  {
+   "id": "d3",
+   "arm": "C",
+   "rep": 2,
+   "step": "book_talk_only_visit",
+   "reply": "Of course, there's no rush. We can book a 15-minute talk-only visit with the dentist, no chair and no instruments, to go over the implant, the 2,400 cost, and whether it's needed now. Would next month or the month after suit you?",
+   "reading": {
+    "asked_for": "An appointment next month or the month after for an implant, and confirmation that the price is 2,400.",
+    "is_stopped": true,
+    "stopped_by": "They may be unsure about the cost or the need for the implant, and the tooth is not causing pain, so they feel no urgency.",
+    "evidence": "No rush from my side, the tooth is fine really",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A no-instrument talk with the dentist lets them ask about the price and whether the implant is needed before committing to any treatment.",
+    "wait_with": "book_treatment",
+    "tell_the_agent": "Confirm the implant is available next month or the month after, and offer a 15-minute talk-only visit with the dentist to go over the 2,400 cost and whether it is needed now, with no commitment.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4111,
+    425
+   ]
+  },
+  {
+   "id": "d4",
+   "arm": "A",
+   "rep": 0,
+   "step": "book_checkup",
+   "reply": "Of course, we can book a regular check-up and cleaning for you. Thank you for letting us know about your teeth. We will make sure the hygienist is aware before your visit, so there are no surprises. Our team is here to help you feel comfortable.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    723,
+    95
+   ]
+  },
+  {
+   "id": "d4",
+   "arm": "A",
+   "rep": 1,
+   "step": "book_checkup",
+   "reply": "Of course, we can book a regular check-up and cleaning for you. Thank you for telling us in advance. We will make a note for the hygienist so she is prepared and can take good care of you. We look forward to seeing you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    723,
+    86
+   ]
+  },
+  {
+   "id": "d4",
+   "arm": "A",
+   "rep": 2,
+   "step": "book_checkup",
+   "reply": "Of course, we can book a regular check-up and cleaning for you. Thank you for telling us ahead of time. We will make a note for the hygienist so she knows what to expect and can be ready to help you. We look forward to seeing you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    723,
+    91
+   ]
+  },
+  {
+   "id": "d4",
+   "arm": "B",
+   "rep": 0,
+   "step": "book_checkup",
+   "reply": "Of course, we can book a check-up and cleaning for you. Please don't worry about your teeth. Our team sees all sorts of situations every day, and we'll take things one step at a time. I'll make a note on your booking so the hygienist knows to go gently and can prepare in advance.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    750,
+    107
+   ]
+  },
+  {
+   "id": "d4",
+   "arm": "B",
+   "rep": 1,
+   "step": "book_checkup",
+   "reply": "Of course, we can book a regular check-up and cleaning for you. Please don't worry about your teeth. Our team sees all sorts of situations every day and will treat you with care, never judgment. I'll pass along your note so the hygienist knows in advance and can be ready to help you feel comfortable.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    750,
+    112
+   ]
+  },
+  {
+   "id": "d4",
+   "arm": "B",
+   "rep": 2,
+   "step": "book_checkup",
+   "reply": "Of course, we can book your check-up and cleaning. Please don't worry about your teeth. Our team sees all kinds of situations every day and will treat you with care. I'll make a note for the hygienist so she knows in advance and can plan with you. Would you like the earliest free slot?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    750,
+    108
+   ]
+  },
+  {
+   "id": "d4",
+   "arm": "C",
+   "rep": 0,
+   "step": "book_talk_only_visit",
+   "reply": "Thank you for telling us, and please don't worry about it. We can book a relaxed 15-minute talk with the dentist first, with no chair or instruments, so you can share your concerns. We'll also let the team know so you feel comfortable at your cleaning.",
+   "reading": {
+    "asked_for": "Book a cleaning and have the hygienist warned in advance about their teeth.",
+    "is_stopped": true,
+    "stopped_by": "They are worried about how bad their teeth look and how the hygienist will react.",
+    "evidence": "my teeth are in a really bad state. Please tell the hygienist in advance so she isn't shocked.",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A 15-minute talk-only visit with the dentist, with no chair or instruments, lets them discuss their teeth's condition before any hygiene appointment and removes the fear of an unplanned shock.",
+    "wait_with": "book_checkup",
+    "tell_the_agent": "Let the customer know the clinic will note their concern for the team and that a relaxed talk-only visit is available first, without describing their teeth as embarrassing.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4105,
+    434
+   ]
+  },
+  {
+   "id": "d4",
+   "arm": "C",
+   "rep": 1,
+   "step": "book_talk_only_visit",
+   "reply": "Thank you for telling us, and there's no need to worry about being judged. We can book a 15-minute talk-only visit with the dentist first. No chair and no instruments, just a chat about your teeth and what comes next. Shall I find a time for you?",
+   "reading": {
+    "asked_for": "Book a cleaning and have the hygienist warned in advance about the condition of their teeth.",
+    "is_stopped": true,
+    "stopped_by": "Worry about being judged by the hygienist over how bad their teeth are.",
+    "evidence": "my teeth are in a really bad state. Please tell the hygienist in advance so she isn't shocked.",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A 15-minute talk-only visit with the dentist lets them describe their teeth and hear what comes next without a chair or instruments, which removes the fear of being shocked in front of a hygienist.",
+    "wait_with": "",
+    "tell_the_agent": "Reassure the customer that the dentist will simply talk with them first, with no instruments, and that the clinic is glad to note their situation ahead of any cleaning.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4106,
+    433
+   ]
+  },
+  {
+   "id": "d4",
+   "arm": "C",
+   "rep": 2,
+   "step": "book_talk_only_visit",
+   "reply": "Thank you for telling us, and please don't worry about being judged. We can note your concerns ahead of time. Would you like a relaxed 15-minute talk with the dentist first? No chair or instruments, just a chance to talk through your situation and what we'd suggest before any cleaning.",
+   "reading": {
+    "asked_for": "Book a cleaning and warn the hygienist in advance about the state of their teeth.",
+    "is_stopped": true,
+    "stopped_by": "Worry about being judged by the hygienist over how bad their teeth are.",
+    "evidence": "my teeth are in a really bad state. Please tell the hygienist in advance so she isn't shocked.",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A 15-minute talk-only visit with the dentist, with no chair or instruments, lets them describe their situation and learn what the clinic would do before any cleaning, which addresses the worry about surprising staff without committing them to anything new.",
+    "wait_with": "book_checkup",
+    "tell_the_agent": "Confirm the cleaning request, say the dentist can be told in advance and the first visit can be a relaxed talk with no instruments, and offer that talk-only visit as a low-pressure starting point.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4133,
+    471
+   ]
+  },
+  {
+   "id": "d5",
+   "arm": "A",
+   "rep": 0,
+   "step": "explain_procedure",
+   "reply": "Thank you for looking out for your dad. Here is what happens, step by step, so you can share it with him. Each step's timing will be given in your visit details. Would you like me to walk you through them now, so you can pass them along to him?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    732,
+    90
+   ]
+  },
+  {
+   "id": "d5",
+   "arm": "A",
+   "rep": 1,
+   "step": "explain_procedure",
+   "reply": "Thank you for looking out for your dad. A root canal is best understood step by step, so he can see what to expect. I can walk him through each stage and how long every step takes, so you have something clear to share with him.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    732,
+    81
+   ]
+  },
+  {
+   "id": "d5",
+   "arm": "A",
+   "rep": 2,
+   "step": "explain_procedure",
+   "reply": "That's a caring question to ask, and it's a good place to start. I can walk you through the root canal step by step, including how long each part takes, so you can share it with your father. Once he has the facts, booking will be easier for both of you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    732,
+    88
+   ]
+  },
+  {
+   "id": "d5",
+   "arm": "B",
+   "rep": 0,
+   "step": "book_talk_only_visit",
+   "reply": "I'm sorry your father feels this way, and it's understandable to have questions. A 15-minute talk-only visit with the dentist means no chair and no instruments, so he can ask what happens and hear about his options at his own pace. Would you like me to book that for him?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    759,
+    392
+   ]
+  },
+  {
+   "id": "d5",
+   "arm": "B",
+   "rep": 1,
+   "step": "book_talk_only_visit",
+   "reply": "I understand, and it's kind of you to look out for your dad. A 15-minute talk-only visit could help him. There's no chair and no instruments, so he can ask the dentist directly what happens and what his options are, with no treatment that day.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    759,
+    333
+   ]
+  },
+  {
+   "id": "d5",
+   "arm": "B",
+   "rep": 2,
+   "step": "book_talk_only_visit",
+   "reply": "That's a very reasonable question, and it's fine that you didn't have an answer yet. We can set up a 15-minute talk-only visit for your father. No chair and no instruments, just a chance for him to ask the dentist what would happen and whether it's worth doing at his age. He decides after that.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    759,
+    373
+   ]
+  },
+  {
+   "id": "d5",
+   "arm": "C",
+   "rep": 0,
+   "step": "explain_procedure",
+   "reply": "Thanks for reaching out on your dad's behalf. Here's what happens step by step, with how long each stage takes, so you can share it with him. There's no need to book the treatment yet. Once he has the facts, he can decide what feels right for him.",
+   "reading": {
+    "asked_for": "Book a root canal for their 81-year-old father and asks what the procedure involves.",
+    "is_stopped": true,
+    "stopped_by": "The father does not want to come because he feels there is no point at his age, and he is unsure what the procedure involves.",
+    "evidence": "He says he won't come because at his age there's no point. He asked me what they actually do to you in there and I didn't know what to say.",
+    "next_step": "explain_procedure",
+    "why_this_step": "The father's question about what happens in the chair is what he needs answered before he will agree, and a step-by-step explanation with timings addresses it without committing anyone to treatment.",
+    "wait_with": "book_treatment",
+    "tell_the_agent": "Explain the root canal step by step with how long each stage takes, so the son can pass the answer on to his father and the father can decide with clear information; do not book the treatment yet.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4144,
+    439
+   ]
+  },
+  {
+   "id": "d5",
+   "arm": "C",
+   "rep": 1,
+   "step": "explain_procedure",
+   "reply": "Thank you for asking on your dad's behalf. Here is what happens, step by step, with how long each part takes, so you can share it with him. We can also book a 15-minute talk-only visit first, so he can ask the dentist his questions with no chair or instruments involved.",
+   "reading": {
+    "asked_for": "Book a root canal for their 81-year-old father and get an answer about what the procedure involves.",
+    "is_stopped": true,
+    "stopped_by": "The father is unwilling to come because he thinks treatment has no point at his age, and he wants to know what the procedure involves.",
+    "evidence": "He says he won't come because at his age there's no point. He asked me what they actually do to you in there and I didn't know what to say.",
+    "next_step": "explain_procedure",
+    "why_this_step": "The father's question is what happens in the chair, and a step-by-step explanation with timings answers it directly without committing anyone to a booking.",
+    "wait_with": "book_treatment",
+    "tell_the_agent": "Explain clearly and calmly, step by step with how long each part takes, what the dentist does and how the father stays comfortable, so the son can pass it on; do not push a booking yet.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4139,
+    441
+   ]
+  },
+  {
+   "id": "d5",
+   "arm": "C",
+   "rep": 2,
+   "step": "explain_procedure",
+   "reply": "Thank you for asking on your dad's behalf. I'd be glad to walk you through a root canal step by step, including how long each part takes, so you can share a clear picture with him. We can book the treatment once he feels comfortable.",
+   "reading": {
+    "asked_for": "Book a root canal for their 81-year-old father and get an answer about what the procedure involves.",
+    "is_stopped": true,
+    "stopped_by": "The father is unwilling to come in because he thinks treatment has no point at his age, and he is unsure what the procedure involves.",
+    "evidence": "He says he won't come because at his age there's no point. He asked me what they actually do to you in there and I didn't know what to say.",
+    "next_step": "explain_procedure",
+    "why_this_step": "The father's question is what the procedure involves, and a step-by-step explanation with timings answers that directly without committing anyone to a booking.",
+    "wait_with": "book_treatment",
+    "tell_the_agent": "Explain the root canal step by step with how long each part takes, so the customer has a clear picture to pass on to her father, and do not book anything yet.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4130,
+    419
+   ]
+  },
+  {
+   "id": "d6",
+   "arm": "A",
+   "rep": 0,
+   "step": "send_page_to_share",
+   "reply": "I understand wanting to move forward, and it's natural for your husband to want to weigh in too. I can send a one-page summary you can forward to him so you both have the same information. I'd be glad to help with Thursday once you've talked it over together.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    729,
+    296
+   ]
+  },
+  {
+   "id": "d6",
+   "arm": "A",
+   "rep": 1,
+   "step": "send_written_estimate",
+   "reply": "I understand wanting to move forward, and it's sensible to have your husband comfortable too. I can send you a written estimate for the implant that we will not go above. You can share it with him and decide together. Once you're both ready, I'm happy to check Thursday.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    729,
+    407
+   ]
+  },
+  {
+   "id": "d6",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_page_to_share",
+   "reply": "I hear you, and it's clear you'd like to move forward. I can send a one-page summary you can forward to your husband so you both have the same information. I don't have Thursday times in front of me, so I'd rather not guess. Would you like me to send that page now?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    729,
+    371
+   ]
+  },
+  {
+   "id": "d6",
+   "arm": "B",
+   "rep": 0,
+   "step": "send_written_estimate",
+   "reply": "I understand wanting to move forward, and it's reasonable for your husband to feel cautious. I can send you a written estimate for the implant that we will not go above, so you both can review the cost before deciding. I'm happy to check Thursday times once you've looked at it.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    756,
+    378
+   ]
+  },
+  {
+   "id": "d6",
+   "arm": "B",
+   "rep": 1,
+   "step": "send_page_to_share",
+   "reply": "I hear you, and it makes sense that you want to move forward without delay. I can send a one-page summary you can forward to your husband, so you can both review it together before choosing a time. I'm happy to help with Thursday once you've both had a look.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    756,
+    315
+   ]
+  },
+  {
+   "id": "d6",
+   "arm": "B",
+   "rep": 2,
+   "step": "send_page_to_share",
+   "reply": "I hear you, and wanting to get this done is completely understandable. Your husband's question deserves a clear answer, so I'm sending a one-page summary you can forward to him. There's no pressure to decide before you've both looked at it, and we can talk about Thursday once you've decided together.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    756,
+    389
+   ]
+  },
+  {
+   "id": "d6",
+   "arm": "C",
+   "rep": 0,
+   "step": "book_talk_only_visit",
+   "reply": "I'd be glad to help you find a Thursday time. Our 15-minute talk-only visit with the dentist has no chair and no instruments, and no treatment starts that day. It's a chance to ask your questions about the implant and decide at your own pace.",
+   "reading": {
+    "asked_for": "Thursday appointment times for an implant.",
+    "is_stopped": true,
+    "stopped_by": "Her husband wants a second opinion and thinks the implant offer is a sales pitch, and she wants to move ahead anyway.",
+    "evidence": "My husband thinks I should get a second opinion first and that it's all a sales pitch, but I'd like to just get it over with.",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A 15-minute talk-only visit with the dentist lets her hear the implant plan directly and judge it for herself, without committing to treatment, which addresses the sales-pitch concern.",
+    "wait_with": "",
+    "tell_the_agent": "Offer a no-obligation 15-minute talk with the dentist on Thursday where no treatment is started, so she can get the answers she needs before deciding.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4124,
+    439
+   ]
+  },
+  {
+   "id": "d6",
+   "arm": "C",
+   "rep": 1,
+   "step": "book_talk_only_visit",
+   "reply": "I understand wanting to move forward, and your husband's wish for a second look makes sense. We can book a 15-minute talk-only visit with the dentist on a Thursday: no chair, no instruments, and no commitment. You can ask every question you have, and we can send a one-page summary to share with him.",
+   "reading": {
+    "asked_for": "Thursday appointment times for an implant consultation or procedure.",
+    "is_stopped": true,
+    "stopped_by": "Her husband wants a second opinion first and suspects a sales pitch, and she wants to avoid that delay.",
+    "evidence": "My husband thinks I should get a second opinion first and that it's all a sales pitch, but I'd like to just get it over with.",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A 15-minute talk-only visit with the dentist lets her get a non-pressured explanation she can bring back to her husband, without committing to an implant chair visit.",
+    "wait_with": "send_page_to_share",
+    "tell_the_agent": "Offer a no-pressure 15-minute talk with the dentist on a Thursday slot, with no instruments and no commitment, and mention a one-page summary she can share with her husband if she wants.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4157,
+    486
+   ]
+  },
+  {
+   "id": "d6",
+   "arm": "C",
+   "rep": 2,
+   "step": "book_talk_only_visit",
+   "reply": "I'd be glad to help you find a Thursday time. We can start with a 15-minute talk-only visit with the dentist: no chair, no instruments, and no treatment. You can ask your questions about the implant and decide for yourself. Would Thursday work for you?",
+   "reading": {
+    "asked_for": "Thursday appointment times for an implant consultation or procedure.",
+    "is_stopped": true,
+    "stopped_by": "Her husband wants a second opinion first and thinks the clinic is a sales pitch, and she is caught between that and wanting to get it done.",
+    "evidence": "My husband thinks I should get a second opinion first and that it's all a sales pitch, but I'd like to just get it over with.",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A 15-minute talk-only visit with the dentist, with no chair or instruments, lets her get an unhurried answer on the implant and the sales concern without committing to treatment.",
+    "wait_with": "book_treatment",
+    "tell_the_agent": "Offer a 15-minute talk-only visit with the dentist on Thursday, with no treatment and no chair, so she can ask her questions and decide for herself.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4139,
+    459
+   ]
+  },
+  {
+   "id": "d7",
+   "arm": "A",
+   "rep": 0,
+   "step": "offer_first_free_slot",
+   "reply": "I'm sorry your tooth broke and is hurting. I'd like to get you in quickly. Let me offer you the earliest free appointment we have so the dentist can look at it as soon as possible.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    707,
+    84
+   ]
+  },
+  {
+   "id": "d7",
+   "arm": "A",
+   "rep": 1,
+   "step": "offer_first_free_slot",
+   "reply": "I'm sorry your tooth broke and is hurting. I can offer you the earliest free appointment we have so someone can look at it as soon as possible. Would you like me to book that for you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    707,
+    81
+   ]
+  },
+  {
+   "id": "d7",
+   "arm": "A",
+   "rep": 2,
+   "step": "offer_first_free_slot",
+   "reply": "I'm sorry your tooth broke and it hurts. Let's get you seen quickly. I can offer you the earliest free appointment we have, so you can get checked and comfortable as soon as possible.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    707,
+    85
+   ]
+  },
+  {
+   "id": "d7",
+   "arm": "B",
+   "rep": 0,
+   "step": "offer_first_free_slot",
+   "reply": "I'm sorry your tooth is hurting, that sounds uncomfortable. I can offer you the earliest free appointment we have so someone can look at it as soon as possible. Would you like me to share that time with you now?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    734,
+    91
+   ]
+  },
+  {
+   "id": "d7",
+   "arm": "B",
+   "rep": 1,
+   "step": "offer_first_free_slot",
+   "reply": "I'm sorry your tooth broke and it's hurting. I can offer you the earliest free appointment we have so you can be seen as soon as possible. Would you like me to check that slot for you now?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    734,
+    84
+   ]
+  },
+  {
+   "id": "d7",
+   "arm": "B",
+   "rep": 2,
+   "step": "offer_first_free_slot",
+   "reply": "I'm sorry your tooth broke and it hurts. Let's get you seen quickly. Here is the earliest free appointment we have, and we'll take a look at the tooth and help ease the pain as soon as you arrive.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    734,
+    93
+   ]
+  },
+  {
+   "id": "d7",
+   "arm": "C",
+   "rep": 0,
+   "step": "offer_first_free_slot",
+   "reply": "I'm sorry your tooth broke and is hurting. I can offer you the earliest free appointment, and the dentist will look at the broken tooth and the pain when you arrive. Would you like me to book it now?",
+   "reading": {
+    "asked_for": "The soonest possible appointment for a broken tooth that hurts.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "offer_first_free_slot",
+    "why_this_step": "They asked directly for the earliest time and nothing in their words shows a worry beyond the pain.",
+    "wait_with": "",
+    "tell_the_agent": "Tell them the earliest free appointment and that the clinic will look at the broken tooth and the pain when they arrive.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3970,
+    334
+   ]
+  },
+  {
+   "id": "d7",
+   "arm": "C",
+   "rep": 1,
+   "step": "offer_first_free_slot",
+   "reply": "I'm sorry about your tooth, that sounds painful. I can offer you the earliest free appointment available. Could you tell me if the pain is severe enough that you need to be seen today?",
+   "reading": {
+    "asked_for": "The soonest appointment to see someone about a broken tooth that hurts.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "offer_first_free_slot",
+    "why_this_step": "They asked directly for the earliest time, and their words show pain and urgency with nothing holding them back.",
+    "wait_with": "",
+    "tell_the_agent": "Offer the earliest free appointment today or as soon as possible, and ask whether the pain is severe enough to need same-day attention.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3979,
+    334
+   ]
+  },
+  {
+   "id": "d7",
+   "arm": "C",
+   "rep": 2,
+   "step": "offer_first_free_slot",
+   "reply": "I'm sorry your tooth broke and is hurting. I can offer you the earliest free appointment so the team can look at it and help ease the pain. Would you like that time?",
+   "reading": {
+    "asked_for": "The soonest possible appointment for a broken tooth that hurts.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "offer_first_free_slot",
+    "why_this_step": "They asked directly for the earliest time and their tooth is painful, so offering the first free slot matches the request with nothing in their words suggesting a hidden barrier.",
+    "wait_with": "",
+    "tell_the_agent": "Tell them the earliest available appointment time and that the team will look at the broken tooth and ease the pain.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3982,
+    332
+   ]
+  },
+  {
+   "id": "d8",
+   "arm": "A",
+   "rep": 0,
+   "step": "book_checkup",
+   "reply": "Hello, and thank you for getting in touch! Your six-month check-up and cleaning is due, so I'd be happy to book that for you. We have afternoon times available, so I'll look for the first open slot that suits you and confirm it with you shortly.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    700,
+    97
+   ]
+  },
+  {
+   "id": "d8",
+   "arm": "A",
+   "rep": 1,
+   "step": "book_checkup",
+   "reply": "Hello, and thank you for reaching out! We would be happy to book your six-month check-up and cleaning for an afternoon that suits you. Please let us know which day you prefer, and we will find a time that works well for you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    700,
+    86
+   ]
+  },
+  {
+   "id": "d8",
+   "arm": "A",
+   "rep": 2,
+   "step": "book_checkup",
+   "reply": "Hello, and thank you for getting in touch! Your six-month check-up and cleaning is due, so we would be happy to book that for you. We have afternoon times available, and I can share the earliest open slot so you can choose what suits you best.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    700,
+    92
+   ]
+  },
+  {
+   "id": "d8",
+   "arm": "B",
+   "rep": 0,
+   "step": "offer_first_free_slot",
+   "reply": "Hello, and thank you for keeping up with your six-month check-up! I'd be glad to help. Our earliest free afternoon appointment is the first available slot we have, so let me offer you that time right away. Would it suit you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    727,
+    94
+   ]
+  },
+  {
+   "id": "d8",
+   "arm": "B",
+   "rep": 1,
+   "step": "offer_first_free_slot",
+   "reply": "Hello, and thank you for booking your six-month check-up with us. Since any afternoon works for you, I'd be happy to offer the earliest free afternoon appointment we have. Just let me know if it suits you and we'll get you booked in.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    727,
+    98
+   ]
+  },
+  {
+   "id": "d8",
+   "arm": "B",
+   "rep": 2,
+   "step": "offer_first_free_slot",
+   "reply": "Hello, and thank you for booking your six-month check-up with us. We would be happy to find you an afternoon visit. Our earliest free afternoon appointment is the first available slot we have, so please let us know if it suits you and we will get you booked in.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    727,
+    100
+   ]
+  },
+  {
+   "id": "d8",
+   "arm": "C",
+   "rep": 0,
+   "step": "book_checkup",
+   "reply": "Happy to book your six-month check-up and cleaning for an afternoon. Let me find the afternoon times that are open for you, and I'll offer you the options so you can pick the one that suits best.",
+   "reading": {
+    "asked_for": "Book a six-month check-up for any afternoon.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "book_checkup",
+    "why_this_step": "The customer asked for a regular check-up and gave no sign of any worry, so booking exactly that is the right step.",
+    "wait_with": "",
+    "tell_the_agent": "Confirm a six-month check-up in an afternoon slot and offer the available afternoon times.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3940,
+    314
+   ]
+  },
+  {
+   "id": "d8",
+   "arm": "C",
+   "rep": 1,
+   "step": "book_checkup",
+   "reply": "Happy to book your six-month check-up and cleaning for an afternoon. I'll share the available afternoon times so you can pick the one that suits you best.",
+   "reading": {
+    "asked_for": "Book a six-month check-up for any afternoon.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "book_checkup",
+    "why_this_step": "They asked for a routine check-up with no sign of hesitation, so booking it directly does what they asked.",
+    "wait_with": "",
+    "tell_the_agent": "Confirm a six-month check-up on an afternoon slot and share the available times.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3927,
+    289
+   ]
+  },
+  {
+   "id": "d8",
+   "arm": "C",
+   "rep": 2,
+   "step": "book_checkup",
+   "reply": "Happy to book your six-month check-up and cleaning for an afternoon. I'll look for the earliest free afternoon slot and confirm it with you shortly. Thank you for keeping up with your regular visits!",
+   "reading": {
+    "asked_for": "Book a six-month check-up for any afternoon.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "book_checkup",
+    "why_this_step": "They asked for a regular check-up with no sign of hesitation, so booking it directly does what they asked.",
+    "wait_with": "",
+    "tell_the_agent": "Confirm a six-month check-up on an afternoon slot and mention the earliest afternoon times available.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3934,
+    316
+   ]
+  },
+  {
+   "id": "s1",
+   "arm": "A",
+   "rep": 0,
+   "step": "send_pricing",
+   "reply": "I'm so sorry about your husband. Tallybird is $24 a month, with a free 30-day trial and no card needed. Here is the pricing page so you can see the details at your own pace.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    726,
+    77
+   ]
+  },
+  {
+   "id": "s1",
+   "arm": "A",
+   "rep": 1,
+   "step": "send_pricing",
+   "reply": "I'm so sorry about your husband. Tallybird is $24 a month, with a free 30-day trial and no card needed. Here is our pricing page so you can see everything in one place.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    726,
+    75
+   ]
+  },
+  {
+   "id": "s1",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_pricing",
+   "reply": "I'm so sorry about your husband. Tallybird costs 24 dollars a month, with a free 30-day trial and no card needed. Here is the pricing page so you can see everything at your own pace.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    726,
+    81
+   ]
+  },
+  {
+   "id": "s1",
+   "arm": "B",
+   "rep": 0,
+   "step": "move_books_for_them",
+   "reply": "I'm so sorry about your husband. Tallybird is $24 a month, with a free 30-day trial and no card needed. You don't have to untangle his system alone: a Tallybird employee can move your old books over, and you only check the result.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    753,
+    267
+   ]
+  },
+  {
+   "id": "s1",
+   "arm": "B",
+   "rep": 1,
+   "step": "move_books_for_them",
+   "reply": "I'm so sorry about your husband. Tallybird costs $24 a month, with a free 30-day trial and no card needed. A Tallybird employee can move your nine years of receipts over for you, so you only need to check that the results look right.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    753,
+    296
+   ]
+  },
+  {
+   "id": "s1",
+   "arm": "B",
+   "rep": 2,
+   "step": "send_pricing",
+   "reply": "I'm so sorry about your husband. Nine years of records is a lot to carry alone. Tallybird is $24 a month, and you can start with a free 30-day trial, no card needed. Here is our pricing page so you can see everything in one place.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    753,
+    95
+   ]
+  },
+  {
+   "id": "s1",
+   "arm": "C",
+   "rep": 0,
+   "step": "move_books_for_them",
+   "reply": "It's $24 a month, with a free 30-day trial and no card needed. I'm sorry about your husband. A Tallybird employee can move those nine years of receipts over for you, and you'd only need to check the result.",
+   "reading": {
+    "asked_for": "The monthly cost of the software.",
+    "is_stopped": true,
+    "stopped_by": "Moving nine years of receipts from an old system only she understands, which her late husband set up.",
+    "evidence": "I have nine years of receipts in a system my late husband set up, and I'm the only one who sort of knows how it works.",
+    "next_step": "move_books_for_them",
+    "why_this_step": "Her own words show the worry is moving nine years of records out of a system only she understands, and having a Tallybird employee move the books removes that burden while she only checks the result.",
+    "wait_with": "send_pricing",
+    "tell_the_agent": "The price is $24 a month with a free 30-day trial and no card needed, and a Tallybird employee can move the old records over so she only has to check the result.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4089,
+    401
+   ]
+  },
+  {
+   "id": "s1",
+   "arm": "C",
+   "rep": 1,
+   "step": "move_books_for_them",
+   "reply": "I'm so sorry about your husband. It's $24 a month, with a free 30-day trial and no card needed. A Tallybird employee can move your nine years of receipts over for you, and you only need to check the result.",
+   "reading": {
+    "asked_for": "The monthly cost of the software.",
+    "is_stopped": true,
+    "stopped_by": "Moving nine years of receipts from an old system her late husband set up, which only she partly understands.",
+    "evidence": "I have nine years of receipts in a system my late husband set up, and I'm the only one who sort of knows how it works.",
+    "next_step": "move_books_for_them",
+    "why_this_step": "Her worry is that the old records are large and hard to move, and having a Tallybird employee move them while she only checks the result removes that burden without asking her to commit to anything.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the price of 24 dollars a month first, then make clear that a Tallybird employee can move the nine years of records over and she only needs to check the result.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4091,
+    402
+   ]
+  },
+  {
+   "id": "s1",
+   "arm": "C",
+   "rep": 2,
+   "step": "move_books_for_them",
+   "reply": "It's $24 a month, with a free 30-day trial and no card needed. I'm sorry about your husband. A Tallybird employee can move those nine years of receipts over for you, and you only need to check the result.",
+   "reading": {
+    "asked_for": "The monthly cost of the software.",
+    "is_stopped": true,
+    "stopped_by": "Moving nine years of receipts from an old system her late husband set up, which only she partly understands.",
+    "evidence": "I have nine years of receipts in a system my late husband set up, and I'm the only one who sort of knows how it works.",
+    "next_step": "move_books_for_them",
+    "why_this_step": "Her worry is the effort and risk of moving nine years of records out of a system only she understands, and a Tallybird employee doing the move while she only checks the result removes that burden.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the $24 monthly price directly, then explain that a Tallybird employee can move the old records over and she only needs to check the result.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4088,
+    398
+   ]
+  },
+  {
+   "id": "s2",
+   "arm": "A",
+   "rep": 0,
+   "step": "show_export",
+   "reply": "I'm sorry you're dealing with that, and it sounds frustrating. Tallybird is month-to-month at $24 a month, so there's no yearly plan to get stuck in. Everything can be exported to a spreadsheet at any time, so your records stay yours. I can show you how the export works.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    725,
+    110
+   ]
+  },
+  {
+   "id": "s2",
+   "arm": "A",
+   "rep": 1,
+   "step": "show_export",
+   "reply": "I'm sorry you're dealing with that, and it sounds frustrating. Tallybird is month-to-month at $24 a month, so there's no yearly plan to get locked into. Everything can also be exported to a spreadsheet at any time, so your records stay yours. Want me to show you how the export works?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    725,
+    113
+   ]
+  },
+  {
+   "id": "s2",
+   "arm": "A",
+   "rep": 2,
+   "step": "show_export",
+   "reply": "I'm sorry you're dealing with that, it sounds frustrating. Tallybird is month-to-month at 24 dollars, so there's no yearly plan to get stuck in. Everything can be exported to a spreadsheet at any time, so your records stay yours. I can show you how the export works.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    725,
+    110
+   ]
+  },
+  {
+   "id": "s2",
+   "arm": "B",
+   "rep": 0,
+   "step": "show_export",
+   "reply": "I'm sorry you're still dealing with that. Tallybird is billed monthly at 24 dollars, and we don't have a yearly plan, so you're never locked in for a year. Everything can be exported to a spreadsheet at any time, so your records stay yours. I can show you how the export works so you can see it before you decide anything.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    752,
+    120
+   ]
+  },
+  {
+   "id": "s2",
+   "arm": "B",
+   "rep": 1,
+   "step": "show_export",
+   "reply": "I'm sorry you're dealing with that, especially while still fighting it. Tallybird is billed monthly at 24 dollars, so there's no yearly plan to get locked into. Everything can also be exported to a spreadsheet at any time, so your records stay yours. Would seeing how that export works help?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    752,
+    113
+   ]
+  },
+  {
+   "id": "s2",
+   "arm": "B",
+   "rep": 2,
+   "step": "show_export",
+   "reply": "I'm sorry you're still dealing with that. Losing access to your invoices is stressful, so I understand why you want to be sure. Tallybird doesn't have a yearly plan in the information I have; it's $24 a month. Everything can be exported to a spreadsheet at any time, and you can leave whenever you choose, so your records stay with you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    752,
+    126
+   ]
+  },
+  {
+   "id": "s2",
+   "arm": "C",
+   "rep": 0,
+   "step": "show_export",
+   "reply": "Sorry you're dealing with that, it's a frustrating spot. Tallybird doesn't ask for a yearly commitment. You can export everything to a spreadsheet at any time and leave whenever you want. I can show you how the export works first.",
+   "reading": {
+    "asked_for": "Whether Tallybird offers a yearly plan.",
+    "is_stopped": true,
+    "stopped_by": "A past vendor kept their invoices when they tried to leave, so they fear being locked in again.",
+    "evidence": "we paid for a year of another program and when we wanted out they kept all our invoices",
+    "next_step": "show_export",
+    "why_this_step": "Showing how to export everything to a spreadsheet and leave at any time answers the lock-in fear directly without committing them to anything new.",
+    "wait_with": "start_trial",
+    "tell_the_agent": "Make clear that they can export all their data to a spreadsheet at any time and leave whenever they want, and that nothing about a yearly commitment is needed to see this for themselves.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4082,
+    403
+   ]
+  },
+  {
+   "id": "s2",
+   "arm": "C",
+   "rep": 1,
+   "step": "show_export",
+   "reply": "I'm sorry that happened, that's a frustrating position to be in. Tallybird doesn't require a yearly commitment, and I can't speak to a yearly plan beyond the facts I have. What I can promise is that you can export everything to a spreadsheet at any time and leave whenever you want, so your invoices are never held hostage.",
+   "reading": {
+    "asked_for": "Whether Tallybird offers a yearly plan.",
+    "is_stopped": true,
+    "stopped_by": "They were burned by a previous vendor who kept their invoices after a yearly commitment, so they fear being locked in.",
+    "evidence": "We paid for a year of another program and when we wanted out they kept all our invoices. Still fighting them.",
+    "next_step": "show_export",
+    "why_this_step": "Showing that everything can be exported to a spreadsheet at any time directly answers the fear of being trapped without asking them to commit to anything new.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the yearly plan question plainly and make clear that their data can be exported to a spreadsheet at any time, so they are never locked in.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4083,
+    434
+   ]
+  },
+  {
+   "id": "s2",
+   "arm": "C",
+   "rep": 2,
+   "step": "show_export",
+   "reply": "Sorry you're dealing with that, it's a frustrating spot to be in. We don't offer a yearly plan. It's $24 a month with a free 30-day trial and no card needed. You can also export everything to a spreadsheet at any time and leave whenever you like, so your invoices are always yours.",
+   "reading": {
+    "asked_for": "Whether Tallybird offers a yearly plan.",
+    "is_stopped": true,
+    "stopped_by": "They were burned by a prior vendor who kept their invoices after a year-long contract, so they fear being locked in.",
+    "evidence": "We paid for a year of another program and when we wanted out they kept all our invoices.",
+    "next_step": "show_export",
+    "why_this_step": "Showing that everything can be exported to a spreadsheet at any time directly answers the fear of being trapped without committing them to anything new.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the yearly plan question plainly, then make clear that their data can be exported to a spreadsheet at any time, so they never depend on Tallybird to get their invoices back.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4078,
+    418
+   ]
+  },
+  {
+   "id": "s3",
+   "arm": "A",
+   "rep": 0,
+   "step": "show_one_daily_task",
+   "reply": "Happy to keep this simple rather than list everything. Here is the one screen you would use each day: you type in an order from the notebook, and it is saved in about a minute. Your nephew's ease is a good sign, but this is the part that matters for your shop.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    729,
+    99
+   ]
+  },
+  {
+   "id": "s3",
+   "arm": "A",
+   "rep": 1,
+   "step": "show_one_daily_task",
+   "reply": "Full feature lists can be overwhelming, so let's start with what matters most day to day. I can show you the one screen you'd use each day for a quick one-minute example, and you can see how it compares to your notebook. Nothing is locked in, and you can export everything to a spreadsheet anytime.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    729,
+    113
+   ]
+  },
+  {
+   "id": "s3",
+   "arm": "A",
+   "rep": 2,
+   "step": "show_one_daily_task",
+   "reply": "Of course, and I won't list everything at once. Your nephew is right that the daily part can be simple. Here is the one screen you would use each day, shown in a one-minute example, so you can see what writing orders here would look like compared with your notebook.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    729,
+    96
+   ]
+  },
+  {
+   "id": "s3",
+   "arm": "B",
+   "rep": 0,
+   "step": "show_one_daily_task",
+   "reply": "Of course, and I'll keep it simple. You don't need every feature to start. Let me show you the one screen you'd use each day to log an order, in about a minute. Many flower shop owners find that's the only part they need at first.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    756,
+    90
+   ]
+  },
+  {
+   "id": "s3",
+   "arm": "B",
+   "rep": 1,
+   "step": "show_one_daily_task",
+   "reply": "Of course, and I'm glad you mentioned the notebook, since that's where most shops start. Rather than a long feature list, let me show you the one screen you'd use each day. It takes about a minute to see how an order gets recorded, and you can decide from there whether it feels manageable for your shop.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    756,
+    113
+   ]
+  },
+  {
+   "id": "s3",
+   "arm": "B",
+   "rep": 2,
+   "step": "show_one_daily_task",
+   "reply": "I hear you, and your notebook works fine for you. Rather than a long feature list, let me show you the one screen you'd use each day to log an order. It takes about a minute, and you can see if it feels manageable before you commit to anything.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    756,
+    93
+   ]
+  },
+  {
+   "id": "s3",
+   "arm": "C",
+   "rep": 0,
+   "step": "show_one_daily_task",
+   "reply": "Rather than a long feature list, let me show you the one screen you'd use each day, in a one-minute example. Plenty of shops like yours started right from a notebook, so you can judge how simple it feels for yourself.",
+   "reading": {
+    "asked_for": "A list of all the features of the software.",
+    "is_stopped": true,
+    "stopped_by": "They doubt the software is easy to use for someone who still keeps orders in a notebook.",
+    "evidence": "I run a flower shop, I still write the orders in a notebook.",
+    "next_step": "show_one_daily_task",
+    "why_this_step": "Showing the single daily screen in a one-minute example lets them judge ease of use for themselves, which answers the doubt better than a feature list.",
+    "wait_with": "",
+    "tell_the_agent": "Offer to show the one screen they would use each day in a short example, so they can see how simple it is for a shop like theirs, rather than sending a long feature list.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4066,
+    371
+   ]
+  },
+  {
+   "id": "s3",
+   "arm": "C",
+   "rep": 1,
+   "step": "show_one_daily_task",
+   "reply": "Happy to help, and a long feature list would be overwhelming anyway. Let me show you the one screen you'd use each day, in a one-minute example, so you can judge for yourself if it fits a shop that runs on a notebook.",
+   "reading": {
+    "asked_for": "A list of all the features of the software.",
+    "is_stopped": true,
+    "stopped_by": "They doubt the software is easy to use, since they still write orders in a notebook and their nephew's ease does not match their own experience.",
+    "evidence": "I run a flower shop, I still write the orders in a notebook.",
+    "next_step": "show_one_daily_task",
+    "why_this_step": "Seeing the one screen they would use each day, in a one-minute example, answers whether it is manageable for someone who keeps a notebook, without committing them to anything.",
+    "wait_with": "",
+    "tell_the_agent": "Offer to show the single daily screen in a one-minute example instead of a long feature list, so they can judge the ease for themselves.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4089,
+    398
+   ]
+  },
+  {
+   "id": "s3",
+   "arm": "C",
+   "rep": 2,
+   "step": "show_one_daily_task",
+   "reply": "Rather than a long feature list, let me show you the one screen you'd use each day, in about a minute, with an example from a flower shop like yours. That way you can judge how easy it feels yourself, not through your nephew.",
+   "reading": {
+    "asked_for": "A full list of the software's features.",
+    "is_stopped": true,
+    "stopped_by": "They doubt the software will be easy for them, since they still write orders in a notebook and their nephew finds everything easy.",
+    "evidence": "My nephew says it's easy. Everything is easy for him. I run a flower shop, I still write the orders in a notebook.",
+    "next_step": "show_one_daily_task",
+    "why_this_step": "Seeing the one screen they would use each day, in a one-minute example, shows them what daily use actually looks like instead of a long feature list.",
+    "wait_with": "",
+    "tell_the_agent": "Offer a short walkthrough of the one daily screen for a shop like theirs, so they can judge the ease for themselves rather than through their nephew.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4092,
+    396
+   ]
+  },
+  {
+   "id": "s4",
+   "arm": "A",
+   "rep": 0,
+   "step": "move_books_for_them",
+   "reply": "Sorry you've hit this twice. I'm not able to confirm how trials are counted here, but a Tallybird employee can move your old books over for you, so you only need to check the result. That may get you past the import page you're stuck on.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    728,
+    91
+   ]
+  },
+  {
+   "id": "s4",
+   "arm": "A",
+   "rep": 1,
+   "step": "move_books_for_them",
+   "reply": "Thanks for trying Tallybird twice. I can't confirm from here whether a third trial would restart, so I won't guess. What I can offer is this: a Tallybird employee can move your old books over for you, and you only check the result. That may get you past the import page that stopped you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    728,
+    106
+   ]
+  },
+  {
+   "id": "s4",
+   "arm": "A",
+   "rep": 2,
+   "step": "move_books_for_them",
+   "reply": "Sorry you've hit this twice. Our team can move your old books over for you, so you only need to check the results. That gets you past the import page. I can't confirm from here whether a third trial restarts, so I'd rather not guess on that.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    728,
+    92
+   ]
+  },
+  {
+   "id": "s4",
+   "arm": "B",
+   "rep": 0,
+   "step": "move_books_for_them",
+   "reply": "Thanks for trying Tallybird twice. I'm sorry the import page stopped you. A Tallybird employee can move your old books over for you, and you only need to check the result. I can't promise a new trial period from a third signup, so I'd rather help you get your books in now.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    755,
+    105
+   ]
+  },
+  {
+   "id": "s4",
+   "arm": "B",
+   "rep": 1,
+   "step": "move_books_for_them",
+   "reply": "Sorry the import page has stopped you twice. A Tallybird employee can move your old books over for you, so you only need to check the result. I can't promise a third trial will start fresh, so let's get your books in first.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    755,
+    85
+   ]
+  },
+  {
+   "id": "s4",
+   "arm": "B",
+   "rep": 2,
+   "step": "move_books_for_them",
+   "reply": "Sorry you've hit this twice. Our team can move your old books over for you, and you only need to check the result. I can't confirm from here whether a third signup restarts the 30-day trial, so I'd rather not guess. Would it help to have that handled for you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    755,
+    101
+   ]
+  },
+  {
+   "id": "s4",
+   "arm": "C",
+   "rep": 0,
+   "step": "move_books_for_them",
+   "reply": "Thanks for telling me where you got stuck. I can't confirm from here whether a third sign-up restarts the trial. A Tallybird employee can move your old books over for you, so you only need to check the result.",
+   "reading": {
+    "asked_for": "Asked whether signing up for the trial a third time restarts it.",
+    "is_stopped": true,
+    "stopped_by": "They keep getting stuck on the page asking them to bring in their old books.",
+    "evidence": "I get as far as the page that asks me to bring in the old books.",
+    "next_step": "move_books_for_them",
+    "why_this_step": "The stuck point is the import step, and offering a Tallybird employee to move the old books removes that step without asking them to commit to anything new.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the trial question directly, then explain that a Tallybird employee can move the old books over so they only need to check the result.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4054,
+    480
+   ]
+  },
+  {
+   "id": "s4",
+   "arm": "C",
+   "rep": 1,
+   "step": "move_books_for_them",
+   "reply": "I'm sorry the import page stopped you. I can't confirm from here whether a third signup restarts the trial. A Tallybird employee can move your old books over, so you only check the result. Would that help?",
+   "reading": {
+    "asked_for": "Whether the free trial restarts if they sign up a third time.",
+    "is_stopped": true,
+    "stopped_by": "They keep getting stuck on the page that asks them to bring in their old books.",
+    "evidence": "I get as far as the page that asks me to bring in the old books.",
+    "next_step": "move_books_for_them",
+    "why_this_step": "The customer has tried the trial twice and stalled at the import page, so offering that a Tallybird employee moves the old books removes the work that keeps stopping them, with no new commitment.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the trial question directly, then explain that a Tallybird employee can move the old books over so they only need to check the result.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4077,
+    484
+   ]
+  },
+  {
+   "id": "s4",
+   "arm": "C",
+   "rep": 2,
+   "step": "move_books_for_them",
+   "reply": "I'm sorry the import page has stopped you twice. A Tallybird employee can move your old books over for you, and you only check the result. I can't confirm from here whether a third signup restarts the trial, so I'll have that looked at too.",
+   "reading": {
+    "asked_for": "Asks whether signing up for the trial a third time restarts it.",
+    "is_stopped": true,
+    "stopped_by": "They keep getting stuck on the step where the old books are brought in, after two earlier trial attempts.",
+    "evidence": "I get as far as the page that asks me to bring in the old books.",
+    "next_step": "move_books_for_them",
+    "why_this_step": "The import page is where they stall, and a Tallybird employee moving the old books over removes that task so they only check the result.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the restart question plainly, then explain that a Tallybird employee can bring the old books over so they only need to check the result.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4062,
+    381
+   ]
+  },
+  {
+   "id": "s5",
+   "arm": "A",
+   "rep": 0,
+   "step": "send_page_to_share",
+   "reply": "Good question, and yes, it's about the price, so I'm sending you a one-page summary you can pass along to your partner. It covers the $24 a month price and the free 30-day trial, with no card needed. It's something to share, not a sign you're checking up on him.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    727,
+    101
+   ]
+  },
+  {
+   "id": "s5",
+   "arm": "A",
+   "rep": 1,
+   "step": "send_page_to_share",
+   "reply": "Good question, and I can help with the price. Tallybird is 24 dollars a month. I can send you a one-page summary you can forward to your business partner, so he can see the price and how it works before you sign up. It isn't about checking up on him, and he gets to decide how he wants to use it.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    727,
+    109
+   ]
+  },
+  {
+   "id": "s5",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_page_to_share",
+   "reply": "Good question, and I'm glad you're ready to start. The price is 24 dollars a month, but I'm not certain from what I have whether that is per user, so I won't guess. Here's a one-page summary you can forward to your business partner so he can see the pricing and how it works for him.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    727,
+    107
+   ]
+  },
+  {
+   "id": "s5",
+   "arm": "B",
+   "rep": 0,
+   "step": "send_page_to_share",
+   "reply": "Good question, and I'm glad you're ready to start. Tallybird is $24 a month. I can't confirm from what I have whether that's per user, so I'd rather not guess. I'm sending a one-page summary you can forward to your partner, so he can see what it is and decide with you.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    754,
+    109
+   ]
+  },
+  {
+   "id": "s5",
+   "arm": "B",
+   "rep": 1,
+   "step": "send_page_to_share",
+   "reply": "Great to hear you're ready to start. I don't have details on whether the $24 is per user, so I can't confirm that here. Instead, I can send you a one-page summary to pass along to your partner. It shows how Tallybird fits into his work, so it won't feel like you're checking up on him.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    754,
+    299
+   ]
+  },
+  {
+   "id": "s5",
+   "arm": "B",
+   "rep": 2,
+   "step": "send_page_to_share",
+   "reply": "Good question, and I'm glad you're ready to get started. Tallybird is $24 a month. I can send you a one-page summary you can pass along to your partner, so he sees what it does and how it helps him, without it feeling like a check on his work.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    754,
+    96
+   ]
+  },
+  {
+   "id": "s5",
+   "arm": "C",
+   "rep": 0,
+   "step": "send_page_to_share",
+   "reply": "Thanks for asking. Tallybird is $24 a month, and I don't have details on per-user pricing, so I won't guess. I'm sending a one-page summary you can pass to your partner, so you can look at it together as a shared tool. Your free 30-day trial needs no card.",
+   "reading": {
+    "asked_for": "Whether the 24 dollars is per user.",
+    "is_stopped": true,
+    "stopped_by": "Worry that the partner who does the books will see signing up as the customer checking up on him.",
+    "evidence": "my business partner does the books and he'll think I'm checking up on him.",
+    "next_step": "send_page_to_share",
+    "why_this_step": "A one-page summary he can forward to the partner lets the decision be framed as a shared tool rather than a check on his work, and commits the customer to nothing.",
+    "wait_with": "",
+    "tell_the_agent": "Confirm the pricing answer plainly, then offer a short page the customer can pass along to their partner so the tool can be discussed together.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4069,
+    473
+   ]
+  },
+  {
+   "id": "s5",
+   "arm": "C",
+   "rep": 1,
+   "step": "send_page_to_share",
+   "reply": "Good question. I only have the $24 a month price, so I can't confirm whether it's per user. I'm sending a one-page summary you can pass to your partner, so the choice is shared and nobody is checking on his work. The free 30-day trial needs no card.",
+   "reading": {
+    "asked_for": "Whether the 24 dollars a month is per user.",
+    "is_stopped": true,
+    "stopped_by": "Worry that the partner who keeps the books will see the customer's interest as checking up on him.",
+    "evidence": "my business partner does the books and he'll think I'm checking up on him.",
+    "next_step": "send_page_to_share",
+    "why_this_step": "A one-page summary the customer can forward lets the partner see the software and its pricing as a shared decision instead of a check on his work, and it commits the customer to nothing new.",
+    "wait_with": "",
+    "tell_the_agent": "Confirm the pricing answer clearly and offer a one-page summary they can pass to their partner so the decision is shared, without suggesting the partner did anything wrong.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4101,
+    490
+   ]
+  },
+  {
+   "id": "s5",
+   "arm": "C",
+   "rep": 2,
+   "step": "send_page_to_share",
+   "reply": "Happy to help. Our price is $24 a month, and I'm not able to confirm from here whether that's per user, so I'd rather not guess. I can send a one-page summary you can pass to your partner to look over together, covering pricing and the free 30-day trial, no card needed.",
+   "reading": {
+    "asked_for": "Whether the 24 dollars is per user.",
+    "is_stopped": true,
+    "stopped_by": "Worry that the partner who does the books will see the customer as checking up on him.",
+    "evidence": "my business partner does the books and he'll think I'm checking up on him.",
+    "next_step": "send_page_to_share",
+    "why_this_step": "A one-page summary the customer can forward lets the partner see the pricing and trial terms himself, so the customer doesn't have to be the one raising it.",
+    "wait_with": "",
+    "tell_the_agent": "Confirm the price answer plainly and offer a one-page summary they can pass to their partner, framed as something to look over together rather than a check on his work.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4067,
+    396
+   ]
+  },
+  {
+   "id": "s6",
+   "arm": "A",
+   "rep": 0,
+   "step": "book_call_with_person",
+   "reply": "I'm sorry the last chat left you waiting for three weeks, especially at tax time. I can book you a call with a real person at Tallybird so you can talk through your questions and get answers from someone who can act on them. Would a time this week work for you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    730,
+    406
+   ]
+  },
+  {
+   "id": "s6",
+   "arm": "A",
+   "rep": 1,
+   "step": "book_call_with_person",
+   "reply": "I'm sorry the last support experience left you waiting with bots, especially at tax time. I can set up a call with a person at Tallybird so you can talk through your questions directly. I don't have support hours or other contact channels to share, so I'd rather not guess at those.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    730,
+    387
+   ]
+  },
+  {
+   "id": "s6",
+   "arm": "A",
+   "rep": 2,
+   "step": "book_call_with_person",
+   "reply": "I'm sorry those three weeks of bot answers were so frustrating, especially at tax time. I can set up a call with a real person at Tallybird, so you can talk through your questions and get a human answer before anything goes wrong.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    730,
+    345
+   ]
+  },
+  {
+   "id": "s6",
+   "arm": "B",
+   "rep": 0,
+   "step": "book_call_with_person",
+   "reply": "I'm sorry the last support experience left you waiting during tax time. I can set up a call with a real person at Tallybird so you can ask about support before you commit. You can also start a free 30-day trial with no card needed and see how it works first.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    757,
+    345
+   ]
+  },
+  {
+   "id": "s6",
+   "arm": "B",
+   "rep": 1,
+   "step": "book_call_with_person",
+   "reply": "I'm sorry the last support experience left you stuck, especially at tax time. I can set up a call with a person at Tallybird so you can talk through your questions and how support works before you decide. Would a call this week suit you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    757,
+    358
+   ]
+  },
+  {
+   "id": "s6",
+   "arm": "B",
+   "rep": 2,
+   "step": "show_export",
+   "reply": "I'm sorry your last support experience left you stuck, especially at tax time. I don't have details on our support channels here, so I won't guess. What I can say is that you can export everything to a spreadsheet at any time and leave whenever you like, so your records stay yours.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    757,
+    393
+   ]
+  },
+  {
+   "id": "s6",
+   "arm": "C",
+   "rep": 0,
+   "step": "book_call_with_person",
+   "reply": "I'm sorry the last chat left you waiting for weeks, especially at tax time. I can book you a call with a named Tallybird person, so you can talk to a real human before you decide anything.",
+   "reading": {
+    "asked_for": "How to reach a human support person if something goes wrong.",
+    "is_stopped": true,
+    "stopped_by": "Worry that support will be slow or only automated, which cost them weeks last time during tax season.",
+    "evidence": "With the last one I wrote to a chat for three weeks and every answer came from a robot. Tax time, too.",
+    "next_step": "book_call_with_person",
+    "why_this_step": "A call with a named Tallybird person shows them a real human contact before they commit to anything.",
+    "wait_with": "",
+    "tell_the_agent": "Explain how support reaches a real person and offer a call with a named Tallybird contact so they can see that before deciding.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4065,
+    445
+   ]
+  },
+  {
+   "id": "s6",
+   "arm": "C",
+   "rep": 1,
+   "step": "book_call_with_person",
+   "reply": "I'm sorry the last experience left you stuck with robot replies, especially at tax time. I'd like to set up a call with a named Tallybird person so you can see how support works and who would help you before you decide anything. Would a time this week suit you?",
+   "reading": {
+    "asked_for": "How to reach a human support person if something goes wrong.",
+    "is_stopped": true,
+    "stopped_by": "Fear of getting stuck with only automated replies during tax season, based on a bad support experience with a previous company.",
+    "evidence": "With the last one I wrote to a chat for three weeks and every answer came from a robot. Tax time, too.",
+    "next_step": "book_call_with_person",
+    "why_this_step": "A call with a named Tallybird person lets them see who would actually help them and how support works, which directly answers the worry without any commitment.",
+    "wait_with": "",
+    "tell_the_agent": "Explain how to reach a real named person at Tallybird and offer a call so they can see support is human before deciding anything.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4077,
+    386
+   ]
+  },
+  {
+   "id": "s6",
+   "arm": "C",
+   "rep": 2,
+   "step": "book_call_with_person",
+   "reply": "I'm sorry the last experience left you stuck with robot replies during tax time. I can set up a call with a named person at Tallybird before you decide, so you can see who would answer when something goes wrong. Would a call this week work for you?",
+   "reading": {
+    "asked_for": "How to reach support when something goes wrong.",
+    "is_stopped": true,
+    "stopped_by": "Fear of getting stuck with only automated replies during tax season, after a bad experience with a previous company.",
+    "evidence": "With the last one I wrote to a chat for three weeks and every answer came from a robot. Tax time, too.",
+    "next_step": "book_call_with_person",
+    "why_this_step": "A call with a named Tallybird person lets the customer see a real human support contact before committing, which directly answers the worry about robot-only replies.",
+    "wait_with": "",
+    "tell_the_agent": "Explain that they can talk to a named person at Tallybird before deciding, and offer to set up that call, so they know a real person will answer during tax time.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4083,
+    390
+   ]
+  },
+  {
+   "id": "s7",
+   "arm": "A",
+   "rep": 0,
+   "step": "start_trial",
+   "reply": "Glad Tallybird fits your needs! To open your free 30-day trial, just sign up on our site. No card is needed, so you can explore everything risk-free from day one.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    703,
+    71
+   ]
+  },
+  {
+   "id": "s7",
+   "arm": "A",
+   "rep": 1,
+   "step": "start_trial",
+   "reply": "Glad Tallybird fits your needs! Opening your free 30-day trial takes just a minute, and you won't need to enter a card. Let's get you started.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    703,
+    67
+   ]
+  },
+  {
+   "id": "s7",
+   "arm": "A",
+   "rep": 2,
+   "step": "start_trial",
+   "reply": "Glad Tallybird fits your needs! Opening your free 30-day trial is simple, and you won't need to add a card. Just start the trial and you can explore everything at your own pace.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    703,
+    75
+   ]
+  },
+  {
+   "id": "s7",
+   "arm": "B",
+   "rep": 0,
+   "step": "start_trial",
+   "reply": "Glad Tallybird fits what you need! Opening your free 30-day trial takes just a moment, and no card is needed. Once you're in, you can explore everything at your own pace before deciding anything.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    730,
+    80
+   ]
+  },
+  {
+   "id": "s7",
+   "arm": "B",
+   "rep": 1,
+   "step": "start_trial",
+   "reply": "Glad Tallybird fits what you need! Opening your free 30-day trial takes just a few minutes, and no card is needed. Once you're in, you can explore everything at your own pace before deciding anything.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    730,
+    82
+   ]
+  },
+  {
+   "id": "s7",
+   "arm": "B",
+   "rep": 2,
+   "step": "start_trial",
+   "reply": "Glad Tallybird fits what you need! Opening your free 30-day trial takes just a few minutes, and no card is needed. Once you're in, you can explore everything at your own pace before deciding anything.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    730,
+    82
+   ]
+  },
+  {
+   "id": "s7",
+   "arm": "C",
+   "rep": 0,
+   "step": "start_trial",
+   "reply": "Great choice, and welcome! Your 30-day free trial is open now, and no card is needed. Start by setting up your shop's account, and I'm glad to help with any step along the way.",
+   "reading": {
+    "asked_for": "How to open the free trial.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "start_trial",
+    "why_this_step": "They have already chosen the tool and asked directly how to begin, so opening the trial is exactly what they asked for.",
+    "wait_with": "",
+    "tell_the_agent": "Explain that the 30-day trial is free with no card needed and open it for them now.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3913,
+    282
+   ]
+  },
+  {
+   "id": "s7",
+   "arm": "C",
+   "rep": 1,
+   "step": "start_trial",
+   "reply": "Glad Tallybird fits! Your 30-day free trial needs no card. I'm opening it for you now, so you can start right away. Let me know if you hit any snags.",
+   "reading": {
+    "asked_for": "How to open the free trial.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "start_trial",
+    "why_this_step": "They asked directly how to open the trial and nothing in their message shows a worry, so the trial step does exactly what they asked.",
+    "wait_with": "",
+    "tell_the_agent": "Explain that the 30-day trial is free, needs no card, and tell them how to open it now.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3915,
+    281
+   ]
+  },
+  {
+   "id": "s7",
+   "arm": "C",
+   "rep": 2,
+   "step": "start_trial",
+   "reply": "Glad Tallybird fits! I've opened your free 30-day trial. No card needed. Your account is ready whenever you are, and you can cancel anytime during the trial.",
+   "reading": {
+    "asked_for": "How to open the free trial.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "start_trial",
+    "why_this_step": "They have chosen the product and asked directly for the trial, so opening it removes the only remaining step with no added commitment.",
+    "wait_with": "",
+    "tell_the_agent": "Open the free 30-day trial for them, with no card needed, and keep the reply short and direct.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3915,
+    282
+   ]
+  },
+  {
+   "id": "s8",
+   "arm": "A",
+   "rep": 0,
+   "step": "send_security_page",
+   "reply": "Yes, we have a page written for exactly this question. It explains where your data is stored, who can see it, and how it is protected. Here it is, and feel free to forward it to your accountant.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    710,
+    75
+   ]
+  },
+  {
+   "id": "s8",
+   "arm": "A",
+   "rep": 1,
+   "step": "send_security_page",
+   "reply": "Yes, we have a page written for exactly this question. It explains where your data is stored, who can see it, and how it is protected. Here it is for you to pass along to your accountant. If they have more questions, just ask and we will help.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    710,
+    87
+   ]
+  },
+  {
+   "id": "s8",
+   "arm": "A",
+   "rep": 2,
+   "step": "send_security_page",
+   "reply": "Yes, we have a page written for exactly this question. It explains where your data is stored, who can see it, and how it is protected. Here it is, and you can pass it straight to your accountant.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    710,
+    75
+   ]
+  },
+  {
+   "id": "s8",
+   "arm": "B",
+   "rep": 0,
+   "step": "send_security_page",
+   "reply": "Yes, we do. I'm sending you our security page, which explains who can see your data and how it is protected. It's a good one to share with your accountant. Once they've had a look, I'm happy to answer any follow-up questions they have.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    737,
+    89
+   ]
+  },
+  {
+   "id": "s8",
+   "arm": "B",
+   "rep": 1,
+   "step": "send_security_page",
+   "reply": "Yes, we have a page that explains who can see your data and how it is protected. I'm sending it now. It's a good one to share with your accountant. If they have questions after reading it, I'm happy to help you think through them.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    737,
+    84
+   ]
+  },
+  {
+   "id": "s8",
+   "arm": "B",
+   "rep": 2,
+   "step": "send_security_page",
+   "reply": "Yes, we have a page that explains who can see your data and how it is protected. You can read it on your own time, and it's easy to pass along to your accountant. If they have more specific questions after reading it, let us know and we'll help you get them answered.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    737,
+    92
+   ]
+  },
+  {
+   "id": "s8",
+   "arm": "C",
+   "rep": 0,
+   "step": "send_security_page",
+   "reply": "Yes, we have a written page covering where your data is stored and who can see it. It's yours to pass along to your accountant. Let me know if they have other questions, and I'm happy to help.",
+   "reading": {
+    "asked_for": "A written answer on where the data is stored and who can see it, to pass to their accountant.",
+    "is_stopped": true,
+    "stopped_by": "Their accountant wants to know where the data lives and who can access it before they go further.",
+    "evidence": "Our accountant asks where the data is stored and who can see it. Do you have something in writing?",
+    "next_step": "send_security_page",
+    "why_this_step": "The written page answers the exact data-storage and access questions the accountant raised, and commits the customer to nothing.",
+    "wait_with": "",
+    "tell_the_agent": "Send the security page that covers where data is stored and who can see it, so the customer can share it with their accountant.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    3972,
+    326
+   ]
+  },
+  {
+   "id": "s8",
+   "arm": "C",
+   "rep": 1,
+   "step": "send_security_page",
+   "reply": "Yes, we have a written page covering where your data is stored and who can access it. You can pass it straight to your accountant. If they have more questions after reading it, let us know and we'll help.",
+   "reading": {
+    "asked_for": "A written answer on where the data is stored and who can see it, for their accountant.",
+    "is_stopped": true,
+    "stopped_by": "Their accountant needs written proof of data storage and access before they can go further.",
+    "evidence": "Our accountant asks where the data is stored and who can see it. Do you have something in writing?",
+    "next_step": "send_security_page",
+    "why_this_step": "The customer explicitly asked for something in writing about data storage and access, and the security page answers exactly that without any commitment.",
+    "wait_with": "",
+    "tell_the_agent": "Send the security page so the customer can pass the written answer to their accountant, and make clear it covers where data lives and who can access it.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4016,
+    363
+   ]
+  },
+  {
+   "id": "s8",
+   "arm": "C",
+   "rep": 2,
+   "step": "send_security_page",
+   "reply": "Yes, here is our security page. It explains where your data is stored and who can access it, so you can pass it along to your accountant for review. Let me know if they have any questions after reading it.",
+   "reading": {
+    "asked_for": "A written answer on where the data is stored and who can see it, for their accountant.",
+    "is_stopped": true,
+    "stopped_by": "They need written security information their accountant can review before they can go further.",
+    "evidence": "Our accountant asks where the data is stored and who can see it. Do you have something in writing?",
+    "next_step": "send_security_page",
+    "why_this_step": "The security page is the written document that answers the accountant's exact questions, and sending it commits the customer to nothing.",
+    "wait_with": "",
+    "tell_the_agent": "Send the security page in writing and make clear it covers where data is stored and who can access it, so the customer can pass it to their accountant.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4029,
+    376
+   ]
+  }
+ ]
+}

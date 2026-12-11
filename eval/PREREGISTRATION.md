@@ -33,3 +33,20 @@ If one of them is false, we say so.
 **First result, Claude Opus 5.5: the idea does not hold.** The tool changed the next step in 3 of 18 stuck cases; we required 6. The plain agent already agreed with the reader in 22 of 24 cases, so there was little left to improve.
 
 **Second question, written before running it.** Does the same rule pass with a small, cheap model (Claude Haiku 5.5) as the business agent and as the model inside the tool? Same cases, same labels, same three conditions. Because we are asking it after seeing the first result, a pass here is only a lead. It would need a new set of messages, written and labelled in advance, before we claim anything.
+
+**Second result, Claude Haiku 5.5: all three conditions pass.** The tool changed the next step in 8 of 18 stuck cases and 0 of 6 plain ones. Agreement with the reader's first choice went from 16 to 20 of 24; with first or second choice, from 20 to 21. As written above, this is a lead and not a finding.
+
+## Confirmation test, registered before its messages were written
+
+- **New material.** 48 messages to three new businesses: 36 where something holds the customer back, 12 plain. They are written by an agent that is not told about the tool, the hypothesis or the earlier messages. A different agent, also not told, labels them.
+- **The tool does not change.** It stays as it was in commit 951d4e1.
+- **Business agent:** Claude Haiku 5.5. The model inside the tool is the same.
+- **Four agents.** A, B and C as before, and D: the plain agent with effort raised from low to high. D is there because a business could simply pay for more thinking instead of adding a tool.
+- **3 runs each, the most frequent step counts.** Correct means the reader's first or second choice.
+
+**It is confirmed only if all four are true:**
+
+1. C differs from A in at least 12 of the 36 stuck cases.
+2. C is correct more often than A, B and D.
+3. Among the cases where exactly one of A and C is correct, C is the correct one in at least three out of four.
+4. C differs from A in at most 2 of the 12 plain cases.
