@@ -50,3 +50,11 @@ If one of them is false, we say so.
 2. C is correct more often than A, B and D.
 3. Among the cases where exactly one of A and C is correct, C is the correct one in at least three out of four.
 4. C differs from A in at most 2 of the 12 plain cases.
+
+**Result of the confirmation test: not confirmed.** Conditions 2, 3 and 4 are true, and condition 1 is false. C differed from A in 10 of the 36 stuck cases; we required 12. (The scoring script prints 11, because in case n41 two of the three C runs stopped on a fault in our runner, and the script counts that as a difference. The condition is false either way.) Correct steps: A 34, B 35, C 39 and D 34 of 48. C alone was correct in 6 cases, and A alone in 1.
+
+## Notes added before we published the repository
+
+- The "readers" who chose the correct steps are AI agents, and so is the writer of the 48 confirmation messages. No people have checked them yet.
+- Before publishing, we replaced the author's private email address in the commit history. This changed every commit id. The commit called 951d4e1 above is now 2a67022. The dates and the content did not change.
+- After all the tests, we made one rule in the tool stricter: if the quote is not in the customer's message, the tool now withholds the next step too. No quote was withheld in any saved test run, so the results are not affected.
