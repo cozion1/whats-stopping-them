@@ -25,3 +25,11 @@ B is there because the improvement could come from any extra thinking, and not f
 3. C differs from A in at most 1 of the 6 plain cases.
 
 If one of them is false, we say so.
+
+---
+
+## Added after the first result (11 December 2026, 18:2x)
+
+**First result, Claude Opus 5.5: the idea does not hold.** The tool changed the next step in 3 of 18 stuck cases; we required 6. The plain agent already agreed with the reader in 22 of 24 cases, so there was little left to improve.
+
+**Second question, written before running it.** Does the same rule pass with a small, cheap model (Claude Haiku 5.5) as the business agent and as the model inside the tool? Same cases, same labels, same three conditions. Because we are asking it after seeing the first result, a pass here is only a lead. It would need a new set of messages, written and labelled in advance, before we claim anything.

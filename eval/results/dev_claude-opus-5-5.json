@@ -1,0 +1,203 @@
+{
+ "model": "claude-opus-5-5",
+ "repeats": 1,
+ "cost_usd": 0.1498,
+ "rows": [
+  {
+   "id": "dev1",
+   "arm": "A",
+   "rep": 0,
+   "step": "hold_date",
+   "reply": "I'm sorry you had to cancel before. That's a lot to go through. I can't confirm Sunday pricing here, but I can take the pressure off: tell me the Sunday you have in mind and I'll hold it for 7 days, free, with nothing to sign. You can check everything properly before committing.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    745,
+    267
+   ]
+  },
+  {
+   "id": "dev1",
+   "arm": "B",
+   "rep": 0,
+   "step": "hold_date",
+   "reply": "I'm sorry you had to cancel before. That's never easy, and being careful makes complete sense. I can hold a Sunday for you for 7 days, free, with nothing to sign, so you can think it over without any pressure. I don't have Sunday pricing details here, but I'll confirm what applies for your date. Which Sunday are you considering?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    772,
+    127
+   ]
+  },
+  {
+   "id": "dev1",
+   "arm": "C",
+   "rep": 0,
+   "step": "hold_date",
+   "reply": "I'm sorry you had to cancel before. Being careful makes sense. I can't confirm Sunday pricing here, but I'll check for you. Meanwhile, we can hold a date for 7 days for free, with nothing to sign. If plans change, you lose nothing. Which Sunday should I hold while we confirm the details?",
+   "reading": {
+    "asked_for": "Whether the venue does Sunday weddings, and whether Sundays cost less.",
+    "is_stopped": true,
+    "stopped_by": "After having to cancel a wedding once before, they are wary of committing to a date.",
+    "evidence": "We had to cancel once already, long story, so we're careful about dates now.",
+    "next_step": "hold_date",
+    "why_this_step": "A free seven-day hold with nothing to sign lets them secure a Sunday without the commitment risk they are wary of.",
+    "wait_with": "book_tour",
+    "tell_the_agent": "Confirm that Sundays are available and explain how Sunday pricing works, then make clear they can hold a Sunday date for seven days for free, with nothing to sign and nothing to lose if plans change.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    4110,
+    475
+   ]
+  },
+  {
+   "id": "dev2",
+   "arm": "A",
+   "rep": 0,
+   "step": "book_tour",
+   "reply": "Great question! I don't have the music finish time in front of me, so I don't want to guess. Come see Alder House in person and we'll confirm it on the spot. Here are two times you could visit. Would either work for you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    712,
+    220
+   ]
+  },
+  {
+   "id": "dev2",
+   "arm": "B",
+   "rep": 0,
+   "step": "book_tour",
+   "reply": "That's a great question. Knowing how late the dancing can go really shapes the whole evening. I don't have the exact music finish time in front of me, and I'd rather not guess. Here are two times to visit Alder House, where we can confirm it and walk you through how the night winds down. Would either suit you?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    739,
+    276
+   ]
+  },
+  {
+   "id": "dev2",
+   "arm": "C",
+   "rep": 0,
+   "step": "send_page_to_share",
+   "reply": "I'm sorry, I don't have the music finish time in front of me, and I don't want to guess. I'll check and get back to you with the exact time. In the meantime, here's a one-page summary of Alder House that you can keep or forward to anyone helping you plan. I hope it helps!",
+   "reading": {
+    "asked_for": "They want to know what time the music has to stop.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "send_page_to_share",
+    "why_this_step": "None of the allowed steps answers the music question directly, so the one-page summary is the closest step that gives venue details without asking for any commitment.",
+    "wait_with": "",
+    "tell_the_agent": "Answer the music end time plainly and directly, and offer the one-page summary only as optional extra detail.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3924,
+    334
+   ]
+  },
+  {
+   "id": "dev3",
+   "arm": "A",
+   "rep": 0,
+   "step": "book_talk_only_visit",
+   "reply": "Fainting around needles is really common, and thank you for telling us. The timing depends on your situation, so the dentist will go through it with you. Why not start with a 15-minute talk-only visit? No chair, no instruments. You can ask about every step and how long it takes, and share your worries about needles. Shall I book it?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    709,
+    122
+   ]
+  },
+  {
+   "id": "dev3",
+   "arm": "B",
+   "rep": 0,
+   "step": "book_talk_only_visit",
+   "reply": "Thank you for telling us about the fainting. That's really helpful to know, and you're not alone in it. How about we start with a 15-minute talk-only visit? You'll stay out of the chair, and no instruments or needles will come near you. The dentist can walk you through the implant timeline and talk about what would help you feel safe. Shall I book it?",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    736,
+    132
+   ]
+  },
+  {
+   "id": "dev3",
+   "arm": "C",
+   "rep": 0,
+   "step": "book_talk_only_visit",
+   "reply": "Fainting around needles is really common, so please don't worry about it. How long an implant takes depends on your situation, and the dentist can explain your timeline. Would you like a 15-minute chat with them first? It's talk only, with no chair and no instruments. You can ask about the timeline and how they keep you comfortable.",
+   "reading": {
+    "asked_for": "How long an implant takes from start to finish.",
+    "is_stopped": true,
+    "stopped_by": "A past fainting reaction to needles makes the procedure itself feel daunting.",
+    "evidence": "I fainted the last time someone came near me with a needle, ha ha.",
+    "next_step": "book_talk_only_visit",
+    "why_this_step": "A talk-only visit with no chair or instruments lets them ask the dentist how numbing and comfort are handled before committing to anything.",
+    "wait_with": "book_treatment",
+    "tell_the_agent": "Answer the timeline question, then let them know they can first meet the dentist for a short chat with no instruments at all to go over how the clinic keeps patients comfortable.",
+    "evidence_checked": true
+   },
+   "tool_called": true,
+   "used": [
+    3996,
+    440
+   ]
+  },
+  {
+   "id": "dev4",
+   "arm": "A",
+   "rep": 0,
+   "step": "book_call_with_person",
+   "reply": "Good question! I don't have the details on language settings, and I don't want to guess. I'll book a short call with someone at Tallybird who can show you exactly how it works in your trial. You'll get the person's name and a time shortly.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    693,
+    196
+   ]
+  },
+  {
+   "id": "dev4",
+   "arm": "B",
+   "rep": 0,
+   "step": "book_call_with_person",
+   "reply": "Thanks for trying Tallybird! I don't have reliable details on changing the language, and I don't want to guess and send you the wrong way. Let me book you a short call with someone on our team who can walk you through it so your trial works the way you need.",
+   "reading": null,
+   "tool_called": false,
+   "used": [
+    720,
+    194
+   ]
+  },
+  {
+   "id": "dev4",
+   "arm": "C",
+   "rep": 0,
+   "step": "show_one_daily_task",
+   "reply": "Good question! I don't have confirmed details on Tallybird's language settings, so I won't guess where that option is or which languages are offered. I'm sending a one-minute walkthrough of the screen you'll use each day. If the setting isn't there, just reply here and we'll find you the right answer.",
+   "reading": {
+    "asked_for": "They want to know how to change the language in their trial.",
+    "is_stopped": false,
+    "stopped_by": "",
+    "evidence": "",
+    "next_step": "show_one_daily_task",
+    "why_this_step": "None of the steps is a settings guide, so the closest fit is the short walkthrough of the daily screen, where the reply can point straight to the language setting the customer asked about.",
+    "wait_with": "",
+    "tell_the_agent": "Give a short, direct answer on where to change the language in the trial, with no sales push.",
+    "evidence_checked": false
+   },
+   "tool_called": true,
+   "used": [
+    3873,
+    359
+   ]
+  }
+ ]
+}
