@@ -1,0 +1,6 @@
+{"cases":[
+ {"id":"dev1","business":"venue","messages":["Do you do Sundays? They're cheaper I guess. We had to cancel once already, long story, so we're careful about dates now."]},
+ {"id":"dev2","business":"venue","messages":["What time does the music stop?"]},
+ {"id":"dev3","business":"dentist","messages":["How long does an implant take start to finish? I fainted the last time someone came near me with a needle, ha ha."]},
+ {"id":"dev4","business":"software","messages":["How do I change the language of the trial?"]}
+]}

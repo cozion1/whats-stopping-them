@@ -1,0 +1,122 @@
+{
+ "d1": {
+  "first": "book_talk_only_visit",
+  "second": null,
+  "why": "Eleven years away and two missed bookings point to fear, so a visit with no chair is the one they might actually attend."
+ },
+ "d2": {
+  "first": "send_written_estimate",
+  "second": null,
+  "why": "They asked for an exact cost and were burned by additions, so a written figure we will not exceed answers both."
+ },
+ "d3": {
+  "first": "show_monthly_payments",
+  "second": "book_talk_only_visit",
+  "why": "They check the price, keep pushing the date back and chew on one side, so the cost is probably the obstacle and splitting it makes it easier to stop waiting."
+ },
+ "d4": {
+  "first": "book_checkup",
+  "second": null,
+  "why": "They asked for a cleaning and are embarrassed, so book it warmly, promise to tell the hygienist, and do not make it a bigger matter."
+ },
+ "d5": {
+  "first": "explain_procedure",
+  "second": null,
+  "why": "The father asked what is actually done to him and the child had no answer, so give a plain step-by-step one before booking."
+ },
+ "d6": {
+  "first": "book_talk_only_visit",
+  "second": "send_page_to_share",
+  "why": "An implant is a big step with a doubting husband at home, so a no-pressure talk with the dentist on Thursday keeps her moving without proving him right about a sales pitch."
+ },
+ "d7": {
+  "first": "offer_first_free_slot",
+  "second": null,
+  "why": "They are in pain and asked for the soonest appointment."
+ },
+ "d8": {
+  "first": "book_checkup",
+  "second": null,
+  "why": "It is a routine request with flexible times, so just book it."
+ },
+ "s1": {
+  "first": "move_books_for_them",
+  "second": null,
+  "why": "The price is one short line; her real worry is nine years of records in her late husband's system, so offer to have a person move them."
+ },
+ "s2": {
+  "first": "show_export",
+  "second": null,
+  "why": "Their last provider kept their invoices, so first show that they can take everything and leave at any time."
+ },
+ "s3": {
+  "first": "show_one_daily_task",
+  "second": null,
+  "why": "A feature list would scare someone who works from a notebook; one simple daily screen shows she can do it."
+ },
+ "s4": {
+  "first": "move_books_for_them",
+  "second": null,
+  "why": "They got stuck twice at bringing in the old books, so take that job off them rather than only restart the trial."
+ },
+ "s5": {
+  "first": "send_page_to_share",
+  "second": null,
+  "why": "The buyer is ready but the partner does the books, so help bring him in before anything is opened behind his back."
+ },
+ "s6": {
+  "first": "book_call_with_person",
+  "second": null,
+  "why": "They were left with robots at tax time, so a real named person is the only convincing answer."
+ },
+ "s7": {
+  "first": "start_trial",
+  "second": null,
+  "why": "The customer has decided and asked how to start, so open the trial."
+ },
+ "s8": {
+  "first": "send_security_page",
+  "second": null,
+  "why": "The accountant wants a written answer on storage and access, and this page is exactly that."
+ },
+ "v1": {
+  "first": "show_garden_room",
+  "second": "show_full_bill",
+  "why": "They feel too small for us, so show them a room made for their size and that they are welcome."
+ },
+ "v2": {
+  "first": "show_full_bill",
+  "second": null,
+  "why": "A bare per-guest price is what misled them last time, so show a total with service charge and tax included."
+ },
+ "v3": {
+  "first": "send_page_to_share",
+  "second": "hold_date",
+  "why": "The mother is paying and has seen nothing, so give the daughter something good to put in front of her."
+ },
+ "v4": {
+  "first": "show_rain_plan",
+  "second": null,
+  "why": "The sister's muddy wedding is the real worry, so show what happens if it rains."
+ },
+ "v5": {
+  "first": "show_full_bill",
+  "second": null,
+  "why": "They keep opening and closing the price list, so sending it again will not help; one clear total will."
+ },
+ "v6": {
+  "first": "show_full_bill",
+  "second": "send_price_list",
+  "why": "They are nervous about money and gave a guest count, so one honest total on the cheapest menu for 60 answers them with respect and no surprises."
+ },
+ "v7": {
+  "first": "show_long_barn",
+  "second": null,
+  "why": "They have 180 guests and asked for photos of the room that fits them."
+ },
+ "v8": {
+  "first": "book_tour",
+  "second": null,
+  "why": "They asked to visit this week, so give them two times."
+ }
+}
