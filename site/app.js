@@ -16,7 +16,7 @@ function stepText(business, step) { return businesses[business].steps[step] || "
 
 function fill(box, business, answer, withReading) {
   box.replaceChildren();
-  if (withReading && answer.reading) box.append(answer.reading.withheld ? line("The tool tells the agent", "The tool quoted words that are not in the customer's message, so our program withheld its reading.", "reading") : answer.reading.is_stopped ? line("The tool tells the agent what is stopping the customer", answer.reading.stopped_by, "reading") : line("The tool tells the agent", "Nothing in the customer's words shows that something is stopping them.", "reading"));
+  if (withReading && answer.reading) box.append(answer.reading.withheld ? line("The tool tells the agent", "The tool quoted words that are not in the customer's message, so our program withheld its reading.", "reading") : answer.reading.is_stopped ? line("The tool tells the agent what is stopping the customer from booking", answer.reading.stopped_by, "reading") : line("The tool tells the agent", "Nothing in the customer's words shows that something is stopping them.", "reading"));
   box.append(line("The agent's next step", stepText(business, answer.step), "step"));
   if (answer.reply) box.append(line("The agent writes to the customer", answer.reply));
 }

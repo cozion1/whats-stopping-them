@@ -4,7 +4,7 @@
 
 The agent runs on a small, cheap model. It sends the price list. But this customer has already paid a garage for two visits where nobody heard the noise, and a price list does not answer the worry that it will happen again.
 
-What's Stopping Them? is a tool that the garage's agent calls before it answers. The agent sends the tool two things: the customer's message, and the steps the agent is allowed to take. The tool tells the agent what is stopping the customer from going ahead, quotes the customer's own words that show it, and names the step to take first. With the tool, the same agent offered this customer a 10-minute drive with a mechanic, so the mechanic can hear the noise as it happens. We ran the agent three times each way. It offered the drive in two of the three runs with the tool, and in none of the three runs without it.
+What's Stopping Them? is a tool that the garage's agent calls before it answers. The agent sends the tool two things: the customer's message, and the steps the agent is allowed to take. The tool tells the agent what is stopping the customer from booking a repair, quotes the customer's own words that show it, and names the step to take first. With the tool, the same agent offered this customer a 10-minute drive with a mechanic, so the mechanic can hear the noise as it happens. We ran the agent three times each way. It offered the drive in two of the three runs with the tool, and in none of the three runs without it.
 
 This customer is one of 48 in our third test. We chose this example because it shows the difference clearly. The tool does not help with every customer, and below we show where it failed.
 
