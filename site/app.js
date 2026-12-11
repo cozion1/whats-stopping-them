@@ -8,8 +8,8 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 let at = 0, run = 0;
 
 const person = (coat) => `<svg viewBox="0 0 190 268" role="img" aria-label="A customer standing at the door of the business"><rect width="190" height="268" fill="#f7fafb"/><rect x="0" y="238" width="190" height="30" fill="#b6cad5"/><rect x="54" y="42" width="112" height="198" fill="#14263b"/><rect class="light" x="62" y="50" width="96" height="190" fill="#fff1c9"/><path class="light" d="M62 240 L158 240 L188 268 L20 268Z" fill="#ffe39a"/><g class="leaf"><rect x="62" y="50" width="96" height="190" fill="#0e6b6f"/><rect x="74" y="64" width="72" height="62" fill="#0a4d52"/><rect x="74" y="142" width="72" height="82" fill="#0a4d52"/><circle cx="148" cy="134" r="5" fill="#ffc94d"/></g><g><path d="M14 262 L14 196 Q14 168 37 168 Q60 168 60 196 L60 262Z" fill="${coat}"/><circle cx="37" cy="148" r="18" fill="#8a5a3c"/><path d="M18 148 Q16 126 37 126 Q59 126 56 148 Q48 136 37 137 Q26 136 18 148Z" fill="#14263b"/></g></svg>`;
-$("alone").innerHTML = `<header><h3>Agent alone</h3></header>${person("#c9543a")}<div class="says"></div>`;
-$("tool").innerHTML = `<header><h3>Same agent, after it asks our tool</h3></header>${person("#c9543a")}<div class="says"></div>`;
+$("alone").innerHTML = `<header><h3>Agent alone</h3></header><div class="door-side">${person("#c9543a")}<p class="tag"></p></div><div class="says"></div>`;
+$("tool").innerHTML = `<header><h3>Same agent, after it asks our tool</h3></header><div class="door-side">${person("#c9543a")}<p class="tag"></p></div><div class="says"></div>`;
 
 function line(label, text, cls) { const p = el("p", cls); p.append(el("span", "label", label), cls === "step" ? el("b", "", text) : text); return p; }
 function stepText(business, step) { return businesses[business].steps[step] || "No answer. A fault in our test program stopped this run."; }
@@ -46,12 +46,13 @@ async function show(id, instant) {
   $("message").replaceChildren(...marked(c.message, c.tool.reading?.evidence));
   fill($("alone").querySelector(".says"), c.business, c.alone, false);
   fill($("tool").querySelector(".says"), c.business, c.tool, true);
-  $("verdict").textContent = "";
+  $("verdict").textContent = ""; document.querySelectorAll(".tag").forEach((t) => (t.textContent = ""));
   document.querySelectorAll(".door").forEach((d) => d.setAttribute("aria-current", d.dataset.id === id));
   const wait = (ms) => new Promise((r) => setTimeout(r, instant ? 0 : ms));
   await wait(700); if (mine !== run) return; stage.classList.add("read");
   await wait(900); if (mine !== run) return;
   $("alone").classList.toggle("open", c.alone.right); $("tool").classList.toggle("open", c.tool.right);
+  for (const side of ["alone", "tool"]) $(side).querySelector(".tag").textContent = c[side].right ? "The right step" : "Not the right step";
   $("verdict").textContent = verdict(c);
 }
 
@@ -71,6 +72,7 @@ $("prev").onclick = () => show(order[(at - 1 + order.length) % order.length]);
 
 const ideas = { movers: "How much for a two bedroom flat? My sister says I should just rent a van.", language: "What does the French course cost? I'm 71, I'd probably be the oldest one there.", garage: "Can you check my brakes? The last garage found five more things each time." };
 for (const [k, b] of Object.entries(businesses)) $("business").append(new Option(`${b.name}, ${b.kind.toLowerCase()}`, k));
+$("business").value = "language";
 $("business").onchange = () => { $("text").value = ideas[$("business").value]; };
 $("business").onchange();
 $("form").onsubmit = async (e) => {
