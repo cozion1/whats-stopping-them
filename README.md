@@ -2,9 +2,9 @@
 
 **A customer writes to a car repair garage's AI agent: "there's a noise from the front left when I turn, sort of a clunk?? took it to a garage twice and both times it didn't do it for them and they charged me for looking. how much is a diagnostic with you"**
 
-The agent runs on a small, cheap model. It sends the price list. But this customer has already paid a garage for two visits where nobody heard the noise, and a price list does not answer the worry that it will happen again.
+The agent runs on a small, cheap model. When it works alone, it sends the price list. But this customer has already paid a garage for two visits where nobody heard the noise, and a price list does not answer the worry that it will happen again.
 
-What's Stopping Them? is a tool that the garage's agent calls before it answers. The agent sends the tool two things: the customer's message, and the steps the agent is allowed to take. The tool tells the agent what is stopping the customer from booking a repair, quotes the customer's own words that show it, and names the step to take first. With the tool, the same agent offered this customer a 10-minute drive with a mechanic, so the mechanic can hear the noise as it happens. We ran the agent three times each way. It offered the drive in two of the three runs with the tool, and in none of the three runs without it.
+What's Stopping Them? is a tool that the garage's agent calls before it answers. The agent sends the tool two things: the customer's message, and the steps the agent is allowed to take. The tool tells the agent what is stopping the customer from booking, quotes the customer's own words that show it, and names the step to take first. With the tool, the same agent offered this customer a 10-minute drive with a mechanic, so the mechanic can hear the noise as it happens. We ran the agent three times each way. It chose the drive as its next step in two of the three runs with the tool, and in none of the three runs without it. In the third run with the tool, it chose a written quote with a fixed maximum price. In one of the runs without the tool, it sent the price list and also mentioned that a drive was possible.
 
 This customer is one of 48 in our third test. We chose this example because it shows the difference clearly. The tool does not help with every customer, and below we show where it failed.
 
@@ -14,7 +14,7 @@ This customer is one of 48 in our third test. We chose this example because it s
 
 ## What we found when we tested it
 
-We tested whether the tool helps a business's agent choose the right next step for a customer. The same agent answered the same customers alone and with the tool. It answered each customer three times, and we counted the step it chose most often. "The right step" is the step that a separate AI agent chose for that customer before the test. For some customers it also named a second step that is just as acceptable, and we count that as right too.
+We tested whether the tool helps a business's agent choose the right next step for a customer. The same agent answered the same customers alone and with the tool. It answered each customer three times, and we counted the step it chose most often. "The right step" is the step that a separate AI agent picked as the best one for that customer before the test. For some customers it also named a second step that is just as acceptable, and we count that as right too.
 
 In every test, some customers had a worry or a problem that was holding them back, and the others only wanted a simple answer. The table counts both kinds.
 
@@ -30,13 +30,13 @@ In test 3:
 
 - For 6 customers the agent was wrong alone and right with the tool. For 1 customer it was right alone and wrong with the tool.
 - We also gave the same agent more thinking time instead of the tool. It was right for 34 of 48, the same as the agent alone.
-- We also tried one extra sentence instead of the tool. It asked the agent to consider what may be holding the customer back. The agent was right for 35 of 48. For the garage customer at the top of this page, the agent with that sentence offered the drive in one run of three.
+- We also tried one extra sentence instead of the tool. It asked the agent to consider what may be holding the customer back. The agent was right for 35 of 48. For the garage customer at the top of this page, the agent with that sentence chose the drive in one run of three.
 - The tool did not change the agent's step for any of the 12 customers who only wanted a simple answer.
 - For one customer (n41), two of the agent's three runs with the tool stopped because our test program had a fault. We count that customer as wrong. The scoring script prints 11 changed steps and not 10, because it counts this fault as a change. The fault is fixed in the live version.
 
 **So we say this and no more:** the tool looks useful for small, cheap agents, and our test is still too small to prove it. If your agent runs on a strong model, you probably do not need this tool.
 
-**Who wrote and judged the test.** We wrote the 24 customers of tests 1 and 2. A separate AI agent wrote the 48 customers of test 3. Two other AI agents, one for each set of customers, chose the right step for every customer. None of these agents was told about the tool. No real customers took part, and no people have checked the answers yet. Asking people to check them is the next thing to do.
+**Who wrote and judged the test.** We wrote the 24 customers of tests 1 and 2. A separate AI agent wrote the 48 customers of test 3. Two other AI agents, one for each set of customers, decided which step was right for every customer. None of these agents was told about the tool. No real customers took part, and no people have checked the answers yet. Asking people to check them is the next thing to do.
 
 ## Connect your agent
 

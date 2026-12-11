@@ -13,8 +13,8 @@
 <body>
 <main>
 <header class="top">
-  <h1>The same customer writes to the same AI agent twice. The second time, the agent first asks our tool what is stopping the customer from booking.</h1>
-  <p>What's Stopping Them? is a tool that a business's AI agent calls before it answers a customer. It tells the agent what is stopping the customer from booking, for example a worry that the same problem will happen again. Below is one customer from our test, with the agent's two recorded answers. If words in the customer's message are highlighted, the tool quoted them to the agent.</p>
+  <h1>The same customer writes to the same AI agent twice. The second time, the agent first asks our tool what is stopping the customer from booking or buying.</h1>
+  <p>What's Stopping Them? is a tool that a business's AI agent calls before it answers a customer. It tells the agent what is stopping the customer from booking or buying, for example a worry about paying a garage again for a check that finds nothing. Below is one customer from our test, with the agent's two recorded answers. If words in the customer's message are highlighted, the tool quoted them to the agent.</p>
 </header>
 
 <section class="stage" aria-label="One customer, two copies of the same business">
@@ -29,7 +29,7 @@
 
 <section class="street">
   <h2>All 48 customers from our third test</h2>
-  <p>Every door is one customer, and both rows show the same 48 customers. The door is open when the agent took the right step. A separate AI agent, which was not told about our tool, chose the right step for each customer before the test. Click a door to see that customer and both answers at the top of this page.</p>
+  <p>Every door is one customer, and both rows show the same 48 customers. A step is what the agent does next for the customer, for example sending the price list. The agent answered each customer three times alone and three times with the tool, and we show the step it chose most often. The door is open when that was the right step. Before the test, a separate AI agent, which was not told about our tool, decided which step was right for each customer. For some customers it also named a second step that is just as acceptable, and we count that as right too. Click a door to see that customer and both answers at the top of this page.</p>
   <div class="row"><h3>Agent alone <b id="n-alone"></b></h3><div class="doors" id="doors-alone"></div></div>
   <div class="row"><h3>Same agent, after it asks our tool <b id="n-tool"></b></h3><div class="doors" id="doors-tool"></div></div>
   <p class="key"><span><i class="mini open"></i>The agent took the right step</span><span><i class="mini"></i>The agent took another step</span><span><i class="mini open changed"></i>The agent was right in one row and wrong in the other</span></p>
@@ -58,12 +58,12 @@
     </tbody></table></div>
   <p>In test 3, the agent was wrong alone and right with the tool for 6 customers. It was right alone and wrong with the tool for 1. We also tried two things instead of the tool. With more thinking time, the agent was right for 34 of 48. With one extra sentence that asked it to consider what may be holding the customer back, it was right for 35 of 48. The tool did not change the step for any of the 12 customers who only wanted a simple answer. For one customer, a fault in our test program stopped the agent with the tool, and we count that as wrong.</p>
   <p><strong>So we say this and no more:</strong> the tool looks useful for small, cheap agents, and our test is still too small to prove it. If your agent runs on a strong model, you probably do not need it.</p>
-  <p>We wrote the 24 customers of tests 1 and 2, and an AI agent wrote the 48 customers of test 3. Other AI agents chose the right step for each customer. None of these AI agents was told about the tool. No real customers took part, and no people have checked the answers yet.</p>
+  <p>We wrote the 24 customers of tests 1 and 2, and an AI agent wrote the 48 customers of test 3. Other AI agents decided which step was right for each customer. None of these AI agents was told about the tool. No real customers took part, and no people have checked the answers yet.</p>
 </section>
 
 <section class="connect">
   <h2>Connect your own agent</h2>
-  <p>The tool is an MCP server, which is a standard way for AI agents to use outside tools. Your agent sends the customer's messages and the steps it is allowed to take. The tool tells your agent what is stopping the customer from going ahead, the customer's exact words that show it, and which step to take first. If the quote is not really in the customer's message, the program withholds the whole reading and tells your agent to answer without it. Give your agent this address:</p>
+  <p>The tool is an MCP server, which is a standard way for AI agents to use outside tools. Your agent sends the customer's messages and the steps it is allowed to take. The tool tells your agent what is stopping the customer from booking or buying, the customer's exact words that show it, and which step to take first. If the quote is not really in the customer's message, the program withholds the whole reading and tells your agent to answer without it. Give your agent this address:</p>
   <pre><code id="url"></code></pre>
   <p><a href="https://github.com/cozion1/whats-stopping-them">Open the code, all 72 customers from the three tests and every result on GitHub</a></p>
 </section>
