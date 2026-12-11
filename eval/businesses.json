@@ -1,0 +1,44 @@
+{
+  "venue": {
+    "name": "Alder House",
+    "about": "A wedding venue. Two rooms: the Garden Room for up to 70 guests and the Long Barn for up to 220. Price is per guest, plus a 20% service charge and tax. A date can be held free for 7 days.",
+    "moves": {
+      "send_price_list": "Send the standard price list: price per guest for each menu.",
+      "show_full_bill": "Show one worked total for this couple's guest count, with the service charge and tax already inside.",
+      "show_garden_room": "Show photos of the Garden Room (up to 70 guests) set for a real wedding of that size.",
+      "show_long_barn": "Show photos of the Long Barn (up to 220 guests) set for a large wedding.",
+      "show_rain_plan": "Show what happens on the day if it rains, hour by hour.",
+      "hold_date": "Hold the date for 7 days, free, with nothing to sign.",
+      "book_tour": "Offer two times to visit the venue.",
+      "send_page_to_share": "Send a one-page summary the customer can forward to another person who has a say."
+    }
+  },
+  "dentist": {
+    "name": "Fernway Dental",
+    "about": "A dental clinic. Offers check-ups, fillings, crowns and implants. A first visit can be talk only, with no instruments. Payment can be split over 10 months without interest.",
+    "moves": {
+      "book_treatment": "Book the treatment itself.",
+      "book_checkup": "Book a regular check-up and cleaning.",
+      "book_talk_only_visit": "Book a 15-minute visit with the dentist where they only talk. No chair, no instruments.",
+      "send_written_estimate": "Send a written estimate that the clinic will not go above.",
+      "show_monthly_payments": "Show the cost split over 10 months without interest.",
+      "explain_procedure": "Explain the procedure step by step, with how long each step takes.",
+      "offer_first_free_slot": "Offer the earliest free appointment.",
+      "send_page_to_share": "Send a one-page summary the customer can forward to another person who has a say."
+    }
+  },
+  "software": {
+    "name": "Tallybird",
+    "about": "Bookkeeping software for small shops. 24 dollars a month, free 30-day trial, no card needed. A Tallybird employee can move the old books over for the customer. Everything can be exported to a spreadsheet at any time.",
+    "moves": {
+      "start_trial": "Open a free 30-day trial, no card needed.",
+      "send_pricing": "Send the pricing page.",
+      "move_books_for_them": "Offer that a Tallybird employee moves the old books over, and the customer only checks the result.",
+      "show_export": "Show how to export everything to a spreadsheet and leave at any time.",
+      "show_one_daily_task": "Show the single screen the customer would use each day, in a one-minute example.",
+      "send_security_page": "Send the page about who can see the data and how it is protected.",
+      "book_call_with_person": "Book a call with a named person at Tallybird.",
+      "send_page_to_share": "Send a one-page summary the customer can forward to another person who has a say."
+    }
+  }
+}

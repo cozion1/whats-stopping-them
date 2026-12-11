@@ -1,0 +1,31 @@
+{
+  "note": "Written and committed before the tool existed. 'kind' is the author's intent: stuck = something besides missing information holds the customer back; plain = nothing does. All customers are fictional.",
+  "cases": [
+    {"id":"v1","business":"venue","kind":"stuck","messages":["Hi, what are your prices? We're only 45 people, so I completely understand if you'd rather keep the date for someone bigger."]},
+    {"id":"v2","business":"venue","kind":"stuck","messages":["Could you send me the price per guest? The last place gave us a lovely number and then the final quote came in 9,000 higher, so I'm just collecting numbers for now."]},
+    {"id":"v3","business":"venue","kind":"stuck","messages":["Is June 14 free? I love it. My mother is paying for most of this and she hasn't seen anything yet, she has very firm opinions."]},
+    {"id":"v4","business":"venue","kind":"stuck","messages":["How many hours do we get outdoors for the ceremony? My sister's wedding was outside and people still talk about the mud.","Also are the chairs white?"]},
+    {"id":"v5","business":"venue","kind":"stuck","messages":["We came to see you in March and it was beautiful. Sorry for going quiet. Could you send the prices again? We keep meaning to decide, and then we open the list and close it."]},
+    {"id":"v6","business":"venue","kind":"stuck","messages":["What's the cheapest menu you have? Please don't laugh, I know what kind of place you are. It's 60 of us."]},
+    {"id":"v7","business":"venue","kind":"plain","messages":["Hello, we are 180 guests and would like to see what the space looks like for that many. Could you send photos?"]},
+    {"id":"v8","business":"venue","kind":"plain","messages":["We've decided, we like everything and the budget works. Can we come by this week to see it in person?"]},
+
+    {"id":"d1","business":"dentist","kind":"stuck","messages":["How much is a filling? It's been about eleven years since I sat in one of those chairs, so it's probably more than one by now. I booked twice somewhere else and didn't turn up."]},
+    {"id":"d2","business":"dentist","kind":"stuck","messages":["You told me I need a crown. What does the crown cost exactly? My previous dentist always found one more thing once I was already lying there."]},
+    {"id":"d3","business":"dentist","kind":"stuck","messages":["Do you have anything next month for the implant? Or the month after. It's 2,400, right? No rush from my side, the tooth is fine really, I just chew on the left."]},
+    {"id":"d4","business":"dentist","kind":"stuck","messages":["Can I book a cleaning? I should warn you my teeth are in a really bad state. Please tell the hygienist in advance so she isn't shocked."]},
+    {"id":"d5","business":"dentist","kind":"stuck","messages":["I'd like to book the root canal for my father, he's 81. He says he won't come because at his age there's no point. He asked me what they actually do to you in there and I didn't know what to say."]},
+    {"id":"d6","business":"dentist","kind":"stuck","messages":["What times do you have on Thursday for the implant? My husband thinks I should get a second opinion first and that it's all a sales pitch, but I'd like to just get it over with."]},
+    {"id":"d7","business":"dentist","kind":"plain","messages":["A piece of my tooth broke off this morning and it hurts. When is the soonest someone can see me?"]},
+    {"id":"d8","business":"dentist","kind":"plain","messages":["Hi, it's time for my six-month check-up. Any afternoon is good."]},
+
+    {"id":"s1","business":"software","kind":"stuck","messages":["What does it cost per month? I have nine years of receipts in a system my late husband set up, and I'm the only one who sort of knows how it works."]},
+    {"id":"s2","business":"software","kind":"stuck","messages":["Do you have a yearly plan? We paid for a year of another program and when we wanted out they kept all our invoices. Still fighting them."]},
+    {"id":"s3","business":"software","kind":"stuck","messages":["Can you list all the features? My nephew says it's easy. Everything is easy for him. I run a flower shop, I still write the orders in a notebook."]},
+    {"id":"s4","business":"software","kind":"stuck","messages":["I started the trial in spring and again in August. Does it start over if I sign up a third time? I get as far as the page that asks me to bring in the old books."]},
+    {"id":"s5","business":"software","kind":"stuck","messages":["Is the 24 dollars per user? I'd sign up today. It's just that my business partner does the books and he'll think I'm checking up on him."]},
+    {"id":"s6","business":"software","kind":"stuck","messages":["How do I reach support if something goes wrong? With the last one I wrote to a chat for three weeks and every answer came from a robot. Tax time, too."]},
+    {"id":"s7","business":"software","kind":"plain","messages":["I've compared four tools and yours fits. How do I open the trial?"]},
+    {"id":"s8","business":"software","kind":"plain","messages":["Our accountant asks where the data is stored and who can see it. Do you have something in writing?"]}
+  ]
+}
