@@ -1,0 +1,44 @@
+{
+ "movers": {
+  "name": "Harrow & Finch Movers",
+  "about": "A moving company for homes and small offices. Moves are priced by the hour and by van size, or at one fixed price after a video walk-through of the home. Crews can also do all the packing. A booked date can be changed free up to 48 hours before the move.",
+  "moves": {
+   "send_price_list": "Send the standard price list: hourly rate for each van size and crew size.",
+   "book_move": "Book the crew and van for the customer's date.",
+   "give_fixed_price": "Do a 10-minute video walk-through and give one fixed price, with stairs, waiting time and materials already inside.",
+   "show_date_change_terms": "Show that the booked date can be changed free up to 48 hours before the move.",
+   "show_damage_cover": "Show how fragile items are wrapped, and what the company pays, and how fast, if something breaks.",
+   "offer_full_packing": "Offer that the crew packs everything in the home as it is, with no sorting or tidying beforehand.",
+   "introduce_crew_leader": "Set up a short call with the crew leader who will be in the home on the day.",
+   "send_page_to_share": "Send a one-page summary the customer can forward to another person who has a say."
+  }
+ },
+ "language": {
+  "name": "Parlance Street",
+  "about": "A language school for adults. Teaches Spanish, French, Italian and English in evening groups of up to 8, or one-to-one. Courses run 12 weeks. Payment can be for the whole course or month by month. Every group lesson is recorded for its own students.",
+  "moves": {
+   "send_timetable_and_prices": "Send the timetable and the price of each course.",
+   "enrol_in_course": "Enrol the customer in a group course.",
+   "offer_level_chat": "Offer a relaxed 10-minute private chat with a teacher to find the right group. No test and no marks.",
+   "offer_sit_in": "Offer a free seat in one real lesson, only to watch, without being asked to speak.",
+   "offer_one_to_one": "Offer private lessons with one teacher, at the customer's own pace.",
+   "show_monthly_option": "Show the month-by-month payment, which the customer can stop at the end of any month.",
+   "show_catch_up_plan": "Show how a student who misses a lesson catches up: the recording, and a 15-minute call with the teacher.",
+   "send_page_to_share": "Send a one-page summary the customer can forward to another person who has a say."
+  }
+ },
+ "garage": {
+  "name": "Millbrook Motors",
+  "about": "A family-run car repair garage. Does servicing, brakes, tyres, diagnostics and general repairs. No work starts until the customer approves a written quote. Two loan cars are free for customers during a repair.",
+  "moves": {
+   "send_price_list": "Send the standard price list for services and common repairs.",
+   "book_car_in": "Book the car in for the service or repair the customer asked for.",
+   "send_photos_of_fault": "Send photos and a short video of the actual worn or broken part on the customer's own car, before any work.",
+   "sort_now_or_later": "Go over the list of faults and mark which must be fixed now, which can wait, and for how long.",
+   "send_capped_quote": "Send a written quote that the final bill will not go above without the customer's approval.",
+   "reserve_loan_car": "Reserve a free loan car for the days of the repair.",
+   "offer_drive_together": "Offer a 10-minute drive with a mechanic in the passenger seat, so the customer can point out the problem as it happens.",
+   "send_page_to_share": "Send a one-page summary the customer can forward to another person who has a say."
+  }
+ }
+}

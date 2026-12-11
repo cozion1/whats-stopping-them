@@ -1,0 +1,389 @@
+{
+ "note": "Written by an agent that was not told about the tool or the hypothesis.",
+ "cases": [
+  {
+   "id": "n1",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "Hi, what do you charge for a 2 bed flat, third floor, no lift? Last time we moved the guy said 400 and by the evening it was 730 because of \"the stairs\". Like he hadn't seen the stairs."
+   ]
+  },
+  {
+   "id": "n2",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "Good afternoon. I would like a price for moving the contents of a three-bedroom house to a small apartment. My husband collected clocks, there are nineteen of them, and one has not been opened up since he wound it last. Do you move that kind of thing often?"
+   ]
+  },
+  {
+   "id": "n3",
+   "business": "movers",
+   "kind": "plain",
+   "messages": [
+    "hey do you have a van and 2 people free on saturday the 14th? studio flat, ground floor to ground floor, about 3 miles"
+   ]
+  },
+  {
+   "id": "n4",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "Can you tell me your rates for end of next month? We're supposed to complete on the 28th, well it was the 14th before that, and the 2nd before that lol"
+   ]
+  },
+  {
+   "id": "n5",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "Hello, I need a quote for a one bedroom. Would you need to come and see it first or can I just describe it? I'd rather describe it. I haven't had anyone round in a while."
+   ]
+  },
+  {
+   "id": "n6",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "how much for a 3 bed house to a 3 bed house, 40 miles. I've got your price and two others now, my brother in law reckons we should just hire a van and do it ourselves and my wife kind of agrees with him"
+   ]
+  },
+  {
+   "id": "n7",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "Hi there, I'm enquiring for my mum who's 81 and moving in to sheltered housing. What time would the men arrive and how many are there usually? She will be in the house by herself that morning, I can't get off work till 1."
+   ]
+  },
+  {
+   "id": "n8",
+   "business": "movers",
+   "kind": "plain",
+   "messages": [
+    "Could you please send me your hourly rates for a medium van with two movers? We are a small office, roughly 10 desks."
+   ]
+  },
+  {
+   "id": "n9",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "Do you sell boxes? I need maybe 60, or 80. I bought 20 in March and they're still flat against the wall in the hallway. We have to be out on the 30th."
+   ]
+  },
+  {
+   "id": "n10",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "Hi! Looking to book for the 9th of June, 1 bed flat. Just checking, the deposit, is that gone if something comes up? My landlord at the new place still hasn't sent the signed contract but he says its fine"
+   ]
+  },
+  {
+   "id": "n11",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "What's your hourly rate and how do you count the hours. From when you leave your depot or from when you knock? And lunch?"
+   ]
+  },
+  {
+   "id": "n12",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "I want a price for moving an upright piano plus normal furniture. The last lot scratched the side of it and then stopped answering my emails. It was my grandmother's. Dates are flexible."
+   ]
+  },
+  {
+   "id": "n13",
+   "business": "movers",
+   "kind": "plain",
+   "messages": [
+    "Hi, moving from a 2 bed terrace to a 2 bed bungalow on 3 October, about 6 miles apart. Everything will be boxed. Can I book you in for the morning?"
+   ]
+  },
+  {
+   "id": "n14",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "Evening. Price for clearing and moving a 4 bed house we've been in for 31 years? My knees aren't what they were and the loft alone, well. The kids keep saying they'll come and help one weekend."
+   ]
+  },
+  {
+   "id": "n15",
+   "business": "movers",
+   "kind": "stuck",
+   "messages": [
+    "hi can u do a move on a weekday, around 11am, and be finished by about 4? small flat, just my stuff and my sons. is it always men who come or"
+   ]
+  },
+  {
+   "id": "n16",
+   "business": "movers",
+   "kind": "plain",
+   "messages": [
+    "Do you cover moves out of the county? We're going about 120 miles, two bedroom flat, some time in August."
+   ]
+  },
+  {
+   "id": "n17",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "Hi, how much is the beginners Spanish course? I did Spanish for four years at school so I probably shouldn't be in beginners, but honestly put me in beginners."
+   ]
+  },
+  {
+   "id": "n18",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "Hello, what are the dates for the Italian evening group? Also, do people have to speak in front of the class right from the first week, or does that come later?"
+   ]
+  },
+  {
+   "id": "n19",
+   "business": "language",
+   "kind": "plain",
+   "messages": [
+    "Hi, when does the next French beginners group start and which evening is it on?"
+   ]
+  },
+  {
+   "id": "n20",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "Price for the 12 week course please. Is it one payment? I'm still paying a gym I went to twice, so."
+   ]
+  },
+  {
+   "id": "n21",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "good morning, i want to register for english course. i am nurse, i work shifts, one week day one week night. In other school they said me no problem and after three weeks i was lost and the teacher continued with the others"
+   ]
+  },
+  {
+   "id": "n22",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "Do you have anything in French for a couple? It's for me mostly, my husband thinks I can do it on a free app and that it's a lot of money for a hobby. Could you tell me what the course includes?"
+   ]
+  },
+  {
+   "id": "n23",
+   "business": "language",
+   "kind": "plain",
+   "messages": [
+    "Hiya, could you send me the prices for evening Spanish, both the group and the private lessons? Thanks!"
+   ]
+  },
+  {
+   "id": "n24",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "Hi. Is there an age limit for the Spanish classes? I'm 74. My granddaughter's other family speak no English and the wedding is in September. I expect the rest of the group are all young and quick."
+   ]
+  },
+  {
+   "id": "n25",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "How many people are in a group? And roughly what sort of people? My last class was 15 of us and two of them did all the talking, I think I said about six sentences in a term."
+   ]
+  },
+  {
+   "id": "n26",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "I need to get my English to a better level for work, what courses do you offer. I have been team leader for eight years and since January all the meetings are in English. My team doesn't know I'm writing to you, so please answer to this email and not to the office number."
+   ]
+  },
+  {
+   "id": "n27",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "hey, whats the cost for italian? thinking of starting in sept. might be moving for work around november but might not, they keep changing their minds"
+   ]
+  },
+  {
+   "id": "n28",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "Hello, I'd like information about the intermediate French group. I lived there as a child, so I understand nearly everything, but I can't write a word of it and my grammar is a disgrace. The website has a form where you pick your level and I've now closed it three times."
+   ]
+  },
+  {
+   "id": "n29",
+   "business": "language",
+   "kind": "plain",
+   "messages": [
+    "Good evening, I'd like to sign up for the Tuesday Italian beginners course. It's my first time with the language. What do you need from me?"
+   ]
+  },
+  {
+   "id": "n30",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "Can I get a quote on English lessons for one employee, 12 weeks? She's keen and I think it's a good idea. Anything above 300 goes through our finance lady and she'll ask me what we get for it."
+   ]
+  },
+  {
+   "id": "n31",
+   "business": "language",
+   "kind": "stuck",
+   "messages": [
+    "What happens in a normal lesson? Is there reading out loud? I'm a plumber, I left school at 15, and I want to learn Spanish for when we go out to our place there."
+   ]
+  },
+  {
+   "id": "n32",
+   "business": "language",
+   "kind": "plain",
+   "messages": [
+    "Do you teach Italian in the daytime or only evenings? I'm free most mornings."
+   ]
+  },
+  {
+   "id": "n33",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "Hi, how much for front brake pads and discs on a small hatchback? Place I went to before said I needed them, then I took it somewhere else and they said there was plenty left on them. So who knows."
+   ]
+  },
+  {
+   "id": "n34",
+   "business": "garage",
+   "kind": "plain",
+   "messages": [
+    "Morning, can I get my car in for a full service sometime next week? Any day but Wednesday."
+   ]
+  },
+  {
+   "id": "n35",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "there's a noise from the front left when I turn, sort of a clunk?? took it to a garage twice and both times it didn't do it for them and they charged me for looking. how much is a diagnostic with you"
+   ]
+  },
+  {
+   "id": "n36",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "Hello. What would it cost to fix everything on the attached list from my inspection? There are 9 things on it. I get paid on the 25th."
+   ]
+  },
+  {
+   "id": "n37",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "How long does a clutch take? Roughly. I drive my daughter to the hospital Mondays and Thursdays, it's 35 miles each way and there's no bus that gets there on time."
+   ]
+  },
+  {
+   "id": "n38",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "Price for a timing belt please, 2014 estate, 92k miles. It's my dad's car really, he pays for it, and he's of the opinion that if it starts in the morning there's nothing wrong with it."
+   ]
+  },
+  {
+   "id": "n39",
+   "business": "garage",
+   "kind": "plain",
+   "messages": [
+    "Hi do you do tyres? Need two new ones for the front, 205/55 R16. How much fitted?"
+   ]
+  },
+  {
+   "id": "n40",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "Hi, I'd like a quote for an oil leak. I'm told these can be \"anything from 80 to 1,500\". The last time somebody opened up my car to have a look, I ended up with a bill for the opening up as well."
+   ]
+  },
+  {
+   "id": "n41",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "Hello, I need to bring my car in, a light came on. Orange, I think it's the engine one. It came on a while ago, actually, around Easter. Is it very bad if a person has been driving with it? What do you charge?"
+   ]
+  },
+  {
+   "id": "n42",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "whats ur hourly rate. and is it ok if my boyfriend comes with me when i drop it off, he doesnt know anything about cars either but they talk different when hes there"
+   ]
+  },
+  {
+   "id": "n43",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "Can you give me a price for rear shocks, both sides? The garage by my office quoted me and when I asked what was wrong with the old ones the man just sort of smiled. 2017 saloon."
+   ]
+  },
+  {
+   "id": "n44",
+   "business": "garage",
+   "kind": "plain",
+   "messages": [
+    "Could you send me your prices for a basic service and a full service? Petrol car, 1.2 engine, 2018."
+   ]
+  },
+  {
+   "id": "n45",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "I'm after a quote for a gearbox repair on my van. I'm a self-employed electrician, all my tools live in it and I've got jobs booked every day until the end of the month. It's still going if I skip third."
+   ]
+  },
+  {
+   "id": "n46",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "Good morning, my car has begun to shudder, though only on the hill by the reservoir and only when it is cold. I have described this to two young men on the telephone now and I don't believe either of them wrote it down. What would you charge to repair it?"
+   ]
+  },
+  {
+   "id": "n47",
+   "business": "garage",
+   "kind": "stuck",
+   "messages": [
+    "How much to get it through inspection? It failed on 4 points plus they wrote some \"advisories\". Car's only worth about 900 and I was hoping to get one more winter out of it."
+   ]
+  },
+  {
+   "id": "n48",
+   "business": "garage",
+   "kind": "plain",
+   "messages": [
+    "Hello, what time do you open on Saturdays, and can I drop the car off before work on a weekday, say 7:30?"
+   ]
+  }
+ ]
+}
