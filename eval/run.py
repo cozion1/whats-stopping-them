@@ -55,9 +55,20 @@ def one(job):
     return {"id": case["id"], "arm": arm, "rep": rep, **answer, "reading": reading, "tool_called": reading is not None, "used": used}
 
 
+def safe(job):
+    """A run that fails is kept in the results as a failure, never dropped in silence."""
+    for attempt in range(3):
+        try:
+            return {**one(job), "failed_attempts": attempt}
+        except Exception as e:
+            error = f"{type(e).__name__}: {e}"[:400]
+            print("failed attempt:", job[0]["id"], job[1], job[2], error, flush=True)
+    return {"id": job[0]["id"], "arm": job[1], "rep": job[2], "step": "FAILED", "reply": "", "reading": None, "tool_called": False, "used": [0, 0], "error": error}
+
+
 jobs = [(c, a, i) for c in cases for a in ARMS for i in range(REPEATS)]
 with ThreadPoolExecutor(6) as pool:
-    rows = list(pool.map(one, jobs))
+    rows = list(pool.map(safe, jobs))
 p = PRICES[MODEL]
 cost = sum(r["used"][0] * p[0] + r["used"][1] * p[1] for r in rows) / 1e6
 (ROOT / "results").mkdir(exist_ok=True)
