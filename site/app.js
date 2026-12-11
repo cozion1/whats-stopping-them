@@ -1,7 +1,7 @@
 const $ = (id) => document.getElementById(id);
 const data = await (await fetch("data.json")).json();
 const { businesses, cases } = data;
-const FIRST = ["n18", "n4", "n21", "n43", "n17", "n9"];
+const FIRST = ["n35", "n4", "n18", "n21", "n43", "n9"];
 const order = [...FIRST, ...cases.map((c) => c.id).filter((id) => !FIRST.includes(id))];
 const byId = Object.fromEntries(cases.map((c) => [c.id, c]));
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -12,11 +12,11 @@ $("alone").innerHTML = `<header><h3>Agent alone</h3></header><div class="door-si
 $("tool").innerHTML = `<header><h3>Same agent, after it asks our tool</h3></header><div class="door-side">${person("#c9543a")}<p class="tag"></p></div><div class="says"></div>`;
 
 function line(label, text, cls) { const p = el("p", cls); p.append(el("span", "label", label), cls === "step" ? el("b", "", text) : text); return p; }
-function stepText(business, step) { return businesses[business].steps[step] || "No answer. A fault in our test program stopped this run."; }
+function stepText(business, step) { return businesses[business].steps[step] || "No answer. A fault in our test program stopped the agent here, so we count this customer as wrong."; }
 
 function fill(box, business, answer, withReading) {
   box.replaceChildren();
-  if (withReading && answer.reading) box.append(answer.reading.is_stopped ? line("The tool tells the agent what is stopping the customer", answer.reading.stopped_by, "reading") : line("The tool tells the agent", "Nothing in these words shows that something is stopping the customer.", "reading"));
+  if (withReading && answer.reading) box.append(answer.reading.withheld ? line("The tool tells the agent", "The tool quoted words that are not in the customer's message, so our program withheld its reading.", "reading") : answer.reading.is_stopped ? line("The tool tells the agent what is stopping the customer", answer.reading.stopped_by, "reading") : line("The tool tells the agent", "Nothing in the customer's words shows that something is stopping them.", "reading"));
   box.append(line("The agent's next step", stepText(business, answer.step), "step"));
   if (answer.reply) box.append(line("The agent writes to the customer", answer.reply));
 }
@@ -30,11 +30,11 @@ function marked(text, quote) {
 
 function verdict(c) {
   const a = c.alone.right, t = c.tool.right;
-  const tail = " An open door means the agent took the step our separate AI reader chose.";
+  const tail = " An open door means the agent took the right step, which a separate AI agent chose before the test.";
   if (t && !a) return "With the tool, the agent took the right step. Alone, it did not." + tail;
-  if (a && !t) return "Here the tool made it worse. Alone, the agent took the right step." + tail;
-  if (a && t) return "Both agents took a right step." + tail;
-  return "Neither agent took the right step." + tail;
+  if (a && !t) return "Here the tool made it worse. Alone, the agent took the right step. With the tool, it did not." + tail;
+  if (a && t) return "The agent took a right step both times, alone and with the tool." + tail;
+  return "The agent did not take the right step, alone or with the tool." + tail;
 }
 
 async function show(id, instant) {

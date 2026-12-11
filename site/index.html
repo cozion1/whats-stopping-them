@@ -13,8 +13,8 @@
 <body>
 <main>
 <header class="top">
-  <h1>The same customer writes to the same AI agent twice. The second time, the agent first asks what is stopping them.</h1>
-  <p>What's Stopping Them? is a tool that a business's AI agent calls before it answers a customer.</p>
+  <h1>The same customer writes to the same AI agent twice. The second time, the agent first asks our tool what is stopping the customer.</h1>
+  <p>What's Stopping Them? is a tool that a business's AI agent calls before it answers a customer. It tells the agent what is stopping the customer from going ahead, for example a worry. Below is one customer from our test, with the agent's two recorded answers. If words in the customer's message are highlighted, the tool quoted them to the agent.</p>
 </header>
 
 <section class="stage" aria-label="One customer, two copies of the same business">
@@ -28,44 +28,44 @@
 </section>
 
 <section class="street">
-  <h2>All 48 customers from our test</h2>
-  <p>Every door is one customer. The door is open when the agent took a step that a separate AI reader had chosen for that customer before the test. Click a door to see that customer above.</p>
+  <h2>All 48 customers from our third test</h2>
+  <p>Every door is one customer, and both rows show the same 48 customers. The door is open when the agent took the right step. A separate AI agent, which was not told about our tool, chose the right step for each customer before the test. Click a door to see that customer and both answers at the top of this page.</p>
   <div class="row"><h3>Agent alone <b id="n-alone"></b></h3><div class="doors" id="doors-alone"></div></div>
-  <div class="row"><h3>Same agent with our tool <b id="n-tool"></b></h3><div class="doors" id="doors-tool"></div></div>
-  <p class="key"><span><i class="mini open"></i>The agent took the right step</span><span><i class="mini"></i>The agent took another step</span><span><i class="mini open changed"></i>The two agents got different results</span></p>
+  <div class="row"><h3>Same agent, after it asks our tool <b id="n-tool"></b></h3><div class="doors" id="doors-tool"></div></div>
+  <p class="key"><span><i class="mini open"></i>The agent took the right step</span><span><i class="mini"></i>The agent took another step</span><span><i class="mini open changed"></i>The agent was right in one row and wrong in the other</span></p>
 </section>
 
 <section class="try">
-  <h2>Write to both agents yourself</h2>
-  <p>Choose a business and write what a customer would write. Both agents answer you live. Please do not include private details.</p>
+  <h2>Write to the agent yourself</h2>
+  <p>Choose one of our three made-up businesses and write what a customer would write. The business's AI agent answers you live twice: once alone, and once after it asks our tool. We do not save your message, but we send it to Anthropic, the company whose AI model writes the answers. Please do not include private details.</p>
   <form id="form">
     <label>Business <select id="business"></select></label>
     <label>Customer's message <textarea id="text" rows="3" maxlength="600" required minlength="5"></textarea></label>
-    <button type="submit" id="send">Send to both agents</button>
+    <button type="submit" id="send">Send and see both answers</button>
   </form>
   <div class="live" id="live" hidden><article id="live-alone"></article><article id="live-tool"></article></div>
 </section>
 
 <section class="results">
   <h2>What we tested, and what failed</h2>
-  <p>We wrote the pass rules into the repository before each run. Two of the three tests did not pass.</p>
+  <p>We tested whether the tool helps a business's agent choose the right next step for a customer. In every test, some customers had a worry or a problem that was holding them back, and the others only wanted a simple answer. We wrote the rules for passing before each test, and they are in our public code. Two of the three tests did not pass.</p>
   <div class="scroll"><table>
-    <thead><tr><th scope="col">Test</th><th scope="col">Right step, agent alone</th><th scope="col">Right step, with our tool</th><th scope="col">Result by our own rule</th></tr></thead>
+    <thead><tr><th scope="col">Test</th><th scope="col">Right step, agent alone</th><th scope="col">Right step, with our tool</th><th scope="col">Result by our own rules</th></tr></thead>
     <tbody>
-      <tr><th scope="row">1. A strong model, Claude Opus 5.5, 24 customers</th><td>22 of 24</td><td>23 of 24</td><td><strong>Failed.</strong> The strong agent already noticed almost everything, so the tool had little to add.</td></tr>
-      <tr><th scope="row">2. A small model, Claude Haiku 5.5, the same 24 customers</th><td>20 of 24</td><td>21 of 24</td><td><strong>Passed.</strong> We asked this question after we saw test 1, so we treated it as a clue only.</td></tr>
+      <tr><th scope="row">1. A strong model, Claude Opus 5.5, 24 customers</th><td>22 of 24</td><td>23 of 24</td><td><strong>Failed.</strong> The tool had to change the step for at least 6 of the 18 customers who were held back. It changed 3. The strong agent already noticed almost everything.</td></tr>
+      <tr><th scope="row">2. A small model, Claude Haiku 5.5, the same 24 customers</th><td>20 of 24</td><td>21 of 24</td><td><strong>Passed.</strong> We decided to run this test after we saw test 1, so it is only a clue.</td></tr>
       <tr><th scope="row">3. The same small model, 48 new customers</th><td>34 of 48</td><td>39 of 48</td><td><strong>Failed by one rule of four.</strong> The tool had to change the step for at least 12 of the 36 customers who were held back. It changed 10.</td></tr>
     </tbody></table></div>
-  <p>In test 3 the tool fixed 6 customers and spoiled 1. Giving the same agent more thinking time did not help: it was right for 34 of 48. The tool did not change the step for any of the 12 customers who only wanted a simple answer.</p>
+  <p>In test 3, the agent was wrong alone and right with the tool for 6 customers. It was right alone and wrong with the tool for 1. We also tried two things instead of the tool. With more thinking time, the agent was right for 34 of 48. With one extra sentence that asked it to consider what may be holding the customer back, it was right for 35 of 48. The tool did not change the step for any of the 12 customers who only wanted a simple answer. For one customer, a fault in our test program stopped the agent with the tool, and we count that as wrong.</p>
   <p><strong>So we say this and no more:</strong> the tool looks useful for small, cheap agents, and our test is still too small to prove it. If your agent runs on a strong model, you probably do not need it.</p>
-  <p>AI agents wrote the customers in test 3 and chose the right step for each one. They did not know about the tool. No real customers took part, and no people checked the answers yet.</p>
+  <p>We wrote the 24 customers of tests 1 and 2, and an AI agent wrote the 48 customers of test 3. Other AI agents chose the right step for each customer. None of these AI agents was told about the tool. No real customers took part, and no people have checked the answers yet.</p>
 </section>
 
 <section class="connect">
   <h2>Connect your own agent</h2>
-  <p>The tool is an MCP server, which is a standard way for AI agents to use outside tools. Your agent sends the customer's messages and the steps it is allowed to take. It gets back what is stopping the customer, the customer's exact words that show it, and which step to take first. If the quote is not really in the customer's words, the tool throws the reading away.</p>
+  <p>The tool is an MCP server, which is a standard way for AI agents to use outside tools. Your agent sends the customer's messages and the steps it is allowed to take. The tool tells your agent what is stopping the customer from going ahead, the customer's exact words that show it, and which step to take first. If the quote is not really in the customer's message, the program withholds the whole reading and tells your agent to answer without it. Give your agent this address:</p>
   <pre><code id="url"></code></pre>
-  <p><a href="https://github.com/cozion1/whats-stopping-them">Open the code, all 72 customers and every result on GitHub</a></p>
+  <p><a href="https://github.com/cozion1/whats-stopping-them">Open the code, all 72 customers from the three tests and every result on GitHub</a></p>
 </section>
 </main>
 <footer><p>The three businesses and all the customers are made up. Built by Zion Cohen (BEZEN) during AGENT STACK 48, 11 to 13 December 2026.</p></footer>

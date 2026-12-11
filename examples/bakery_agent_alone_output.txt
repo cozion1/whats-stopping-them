@@ -1,0 +1,18 @@
+=== RUN 1, THE AGENT ALONE
+CUSTOMER: Hi, how much is a chocolate cake for 12? It's for my son's class. Last year a bakery told me 'it should be fine' about the nuts and I ended up baking until 2am.
+
+THE AGENT: I'd be glad to help with a chocolate cake for 12. Since you've been burned by vague reassurance before, I'm sending you our exact allergy page first. It shows how we keep nuts away from nut-free cakes, so you can judge for yourself. Pricing comes next if you'd like it.
+
+STEP: show_allergy_page
+=== RUN 2, THE AGENT ALONE
+CUSTOMER: Hi, how much is a chocolate cake for 12? It's for my son's class. Last year a bakery told me 'it should be fine' about the nuts and I ended up baking until 2am.
+
+THE AGENT: I'm sorry about last year. I won't say "it should be fine." Instead, I'll show you exactly how our kitchen keeps nuts away from nut-free cakes, so you can judge for yourself. I can send the chocolate cake price for 12 right after.
+
+STEP: show_allergy_page
+=== RUN 3, THE AGENT ALONE
+CUSTOMER: Hi, how much is a chocolate cake for 12? It's for my son's class. Last year a bakery told me 'it should be fine' about the nuts and I ended up baking until 2am.
+
+THE AGENT: Sorry about your experience last year. Since this is for a class, I'd like you to see exactly how we keep nuts away from nut-free cakes before you decide. I'm sending our allergy page now, and I can send the price list for the chocolate cake for 12 next. If you tell me the class's allergy needs, I can check them against our kitchen practices.
+
+STEP: show_allergy_page

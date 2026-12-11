@@ -69,5 +69,5 @@ def whats_stopping_them(customer_messages, allowed_steps, about_business="", cli
     quote = _plain(reading["evidence"]).strip("\"'. ")
     reading["evidence_checked"] = bool(quote) and quote in _plain(" ".join(customer_messages))
     if reading["is_stopped"] and not reading["evidence_checked"]:
-        reading.update(is_stopped=False, stopped_by="", evidence="", withheld="The quote was not found in the customer's words, so the reading was withheld.")
+        reading.update(is_stopped=False, stopped_by="", evidence="", next_step="", why_this_step="", wait_with="", tell_the_agent="", withheld="The quote was not found in the customer's words, so the whole reading was withheld. Answer the customer without it.")
     return reading
