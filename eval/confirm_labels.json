@@ -1,0 +1,242 @@
+{
+ "n1": {
+  "first": "give_fixed_price",
+  "second": null,
+  "why": "They were overcharged for stairs last time, so give one price with the stairs already inside."
+ },
+ "n2": {
+  "first": "show_damage_cover",
+  "second": null,
+  "why": "The late husband's clocks are what matters to her, so show how they would be protected."
+ },
+ "n3": {
+  "first": "book_move",
+  "second": null,
+  "why": "Date, size and distance are all given, so check the slot and book it."
+ },
+ "n4": {
+  "first": "show_date_change_terms",
+  "second": null,
+  "why": "The completion date has already moved twice, so they need to know a date can move freely."
+ },
+ "n5": {
+  "first": "offer_full_packing",
+  "second": "send_price_list",
+  "why": "They seem embarrassed about the state of the home, so tell them the crew takes it as it is with no tidying."
+ },
+ "n6": {
+  "first": "send_page_to_share",
+  "second": null,
+  "why": "The wife and brother-in-law are leaning towards doing it themselves, so give him something clear to show them."
+ },
+ "n7": {
+  "first": "introduce_crew_leader",
+  "second": null,
+  "why": "An 81-year-old will be alone with strangers, so let the family know who is coming and speak to him beforehand."
+ },
+ "n8": {
+  "first": "send_price_list",
+  "second": null,
+  "why": "They asked for a specific hourly rate, so send it."
+ },
+ "n9": {
+  "first": "offer_full_packing",
+  "second": null,
+  "why": "Boxes bought in March are still flat and the deadline is fixed, so they need packing done rather than more boxes."
+ },
+ "n10": {
+  "first": "show_date_change_terms",
+  "second": null,
+  "why": "The contract is unsigned, so tell them first what happens if the date has to change."
+ },
+ "n11": {
+  "first": "give_fixed_price",
+  "second": "send_price_list",
+  "why": "The questions about depot time and lunch show a worry about the running clock, which one fixed price removes."
+ },
+ "n12": {
+  "first": "show_damage_cover",
+  "second": null,
+  "why": "The last movers damaged the heirloom piano and vanished, so show the protection and who pays before the price."
+ },
+ "n13": {
+  "first": "book_move",
+  "second": null,
+  "why": "They have all the details ready and ask to be booked, so book them."
+ },
+ "n14": {
+  "first": "offer_full_packing",
+  "second": null,
+  "why": "Thirty-one years of belongings and bad knees make the packing the real obstacle, and the children's help is not certain."
+ },
+ "n15": {
+  "first": "introduce_crew_leader",
+  "second": null,
+  "why": "The unfinished question about men coming shows concern about who enters the home, so let them speak to that person first."
+ },
+ "n16": {
+  "first": "give_fixed_price",
+  "second": "send_price_list",
+  "why": "For a 120-mile move one fixed price is the most useful answer to a straightforward enquiry."
+ },
+ "n17": {
+  "first": "offer_level_chat",
+  "second": null,
+  "why": "They are unsure of their level and playing it safe, so a relaxed chat finds the right group without a test."
+ },
+ "n18": {
+  "first": "offer_sit_in",
+  "second": null,
+  "why": "They are nervous about speaking in front of others, so let them watch a real lesson and see for themselves."
+ },
+ "n19": {
+  "first": "send_timetable_and_prices",
+  "second": null,
+  "why": "A simple question about date and evening is answered by the timetable."
+ },
+ "n20": {
+  "first": "show_monthly_option",
+  "second": null,
+  "why": "The unused gym membership shows a fear of being locked in, so show they can stop any month."
+ },
+ "n21": {
+  "first": "show_catch_up_plan",
+  "second": null,
+  "why": "Shift work means missed lessons and the last school left them behind, so show exactly how they would catch up."
+ },
+ "n22": {
+  "first": "send_page_to_share",
+  "second": null,
+  "why": "The husband doubts the value, so give her a clear page on what the course includes that she can show him."
+ },
+ "n23": {
+  "first": "send_timetable_and_prices",
+  "second": null,
+  "why": "A plain request for prices deserves the prices."
+ },
+ "n24": {
+  "first": "offer_sit_in",
+  "second": "offer_one_to_one",
+  "why": "She or he fears being the slow older one, and watching a lesson will show whether that is true."
+ },
+ "n25": {
+  "first": "offer_sit_in",
+  "second": "offer_one_to_one",
+  "why": "They were drowned out in a big class, so let them see how speaking time is shared in a group of eight."
+ },
+ "n26": {
+  "first": "offer_one_to_one",
+  "second": "offer_level_chat",
+  "why": "A team leader hiding the difficulty from the team needs privacy and work-focused help."
+ },
+ "n27": {
+  "first": "show_monthly_option",
+  "second": null,
+  "why": "They may have to move in November, so paying monthly lets them start without risk."
+ },
+ "n28": {
+  "first": "offer_level_chat",
+  "second": null,
+  "why": "Their level fits no box on the form, so a friendly chat replaces the form they keep closing."
+ },
+ "n29": {
+  "first": "enrol_in_course",
+  "second": null,
+  "why": "They have chosen the course and asked what is needed, so enrol them."
+ },
+ "n30": {
+  "first": "send_page_to_share",
+  "second": null,
+  "why": "The finance lady will ask what they get, so give a page that answers her."
+ },
+ "n31": {
+  "first": "offer_sit_in",
+  "second": null,
+  "why": "He worries about reading aloud and school-style lessons, so let him watch one with nothing asked of him."
+ },
+ "n32": {
+  "first": "offer_one_to_one",
+  "second": "send_timetable_and_prices",
+  "why": "Groups run only in the evening, so private lessons are the likely way to use free mornings."
+ },
+ "n33": {
+  "first": "send_photos_of_fault",
+  "second": null,
+  "why": "Two garages disagreed, so photos of their own pads and discs settle it."
+ },
+ "n34": {
+  "first": "book_car_in",
+  "second": null,
+  "why": "They want a service next week, so book it."
+ },
+ "n35": {
+  "first": "offer_drive_together",
+  "second": null,
+  "why": "The noise never appears for the mechanic, so ride along while the customer makes it happen."
+ },
+ "n36": {
+  "first": "sort_now_or_later",
+  "second": null,
+  "why": "Nine faults and a payday ahead mean they need to know what is urgent and what can wait."
+ },
+ "n37": {
+  "first": "reserve_loan_car",
+  "second": null,
+  "why": "The hospital runs cannot be missed, so secure a car for those days first."
+ },
+ "n38": {
+  "first": "send_page_to_share",
+  "second": null,
+  "why": "The father pays and is not convinced, so give a simple page explaining why the belt matters."
+ },
+ "n39": {
+  "first": "send_price_list",
+  "second": null,
+  "why": "They gave the tyre size and want a fitted price, so give it."
+ },
+ "n40": {
+  "first": "send_capped_quote",
+  "second": null,
+  "why": "They fear an open-ended bill, so put a ceiling in writing before anything is opened up."
+ },
+ "n41": {
+  "first": "book_car_in",
+  "second": "sort_now_or_later",
+  "why": "The light has been on for months and they asked to come in, so get the car looked at without any scolding."
+ },
+ "n42": {
+  "first": "send_photos_of_fault",
+  "second": "send_capped_quote",
+  "why": "She expects to be talked down to about cars, so promise to show her the actual fault before any work."
+ },
+ "n43": {
+  "first": "send_photos_of_fault",
+  "second": null,
+  "why": "They asked what was wrong and got a smile, so show them the actual part before talking about replacing it."
+ },
+ "n44": {
+  "first": "send_price_list",
+  "second": null,
+  "why": "They gave the car details and want two prices, so send them."
+ },
+ "n45": {
+  "first": "reserve_loan_car",
+  "second": "sort_now_or_later",
+  "why": "He cannot lose working days, so keeping him on the road comes before the repair price."
+ },
+ "n46": {
+  "first": "offer_drive_together",
+  "second": null,
+  "why": "Nobody has listened to the description, and the fault only shows on one hill, so go and feel it with them."
+ },
+ "n47": {
+  "first": "sort_now_or_later",
+  "second": null,
+  "why": "On a 900 car they need to know what must be done to pass and what can wait through one winter."
+ },
+ "n48": {
+  "first": "book_car_in",
+  "second": null,
+  "why": "They want to drop the car off early on a weekday, so answer the hours and arrange the drop-off."
+ }
+}
